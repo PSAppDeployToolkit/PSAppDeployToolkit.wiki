@@ -5,7 +5,7 @@
 
 Removes all MSI applications matching the specified application name.
 
-SYNTAX
+## SYNAX
 
 Remove-MSIApplications \[-Name\] \<String\> \[-Exact\] \[-WildCard\] \[\[-Parameters\] \<String\>\] \[\[-AddParameters\] \<String\>\] \[\[-FilterApplication\] \<Array\>\] \[\[-ExcludeFromUninstall\] \<Array\>\]
 

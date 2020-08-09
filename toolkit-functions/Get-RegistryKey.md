@@ -5,7 +5,7 @@
 
 Retrieves value names and value data for a specified registry key or optionally, a specific value.
 
-SYNTAX
+## SYNAX
 
 Get-RegistryKey \[-Key\] \<String\> \[\[-Value\] \<String\>\] \[\[-SID\] \<String\>\] \[-ReturnEmptyKeyIfExists\] \[-DoNotExpandEnvironmentNames\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

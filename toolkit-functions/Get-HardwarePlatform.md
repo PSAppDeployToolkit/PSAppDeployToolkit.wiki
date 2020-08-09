@@ -5,7 +5,7 @@
 
 Retrieves information about the hardware platform (physical or virtual)
 
-SYNTAX
+## SYNAX
 
 Get-HardwarePlatform \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

@@ -5,7 +5,7 @@
 
 Returns the date/time for the local culture in a universal sortable date time pattern.
 
-SYNTAX
+## SYNAX
 
 Get-UniversalDate \[\[-DateTime\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

@@ -5,7 +5,7 @@
 
 Performs a gpupdate command to refresh Group Policies on the local machine.
 
-SYNTAX
+## SYNAX
 
 Update-GroupPolicy \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

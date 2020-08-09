@@ -5,7 +5,7 @@
 
 Create a new folder.
 
-SYNTAX
+## SYNAX
 
 New-Folder \[-Path\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

@@ -5,7 +5,7 @@
 
 Creates an Active Setup entry in the registry to execute a file for each user upon login.
 
-SYNTAX
+## SYNAX
 
 Set-ActiveSetup -StubExePath \<String\> \[-Arguments \<String\>\] \[-Description \<String\>\] \[-Key \<String\>\] \[-Version \<String\>\] \[-Locale \<String\>\] \[-DisableActiveSetup\] \[-ContinueOnError \<Boolean\>\]
 

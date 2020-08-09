@@ -5,7 +5,7 @@
 
 Execute a process with a logged in user account, by using a scheduled task, to provide interaction with user in the SYSTEM context.
 
-SYNTAX
+## SYNAX
 
 Execute-ProcessAsUser \[\[-UserName\] \<String\>\] \[-Path\] \<String\> \[\[-Parameters\] \<String\>\] \[-SecureParameters\] \[\[-RunLevel\] \<String\>\] \[-Wait\] \[-PassThru\] \[\[-ContinueOnError\] \<Boolean\>\]
 

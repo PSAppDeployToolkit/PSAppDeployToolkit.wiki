@@ -7,7 +7,7 @@ Reads SummaryInfo targeted product codes in MSP file and determines if the MSP f
 
 If a valid installed product is found, triggers the Execute-MSI function to patch the installation.
 
-SYNTAX
+## SYNAX
 
 Execute-MSP \[-Path\] \<String\> \[\<CommonParameters\>\]
 

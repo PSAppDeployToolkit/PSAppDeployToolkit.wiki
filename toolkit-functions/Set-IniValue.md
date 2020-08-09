@@ -5,7 +5,7 @@
 
 Opens an INI file and sets the value of the specified section and key.
 
-SYNTAX
+## SYNAX
 
 Set-IniValue \[-FilePath\] \<String\> \[-Section\] \<String\> \[-Key\] \<String\> \[-Value\] \<Object\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

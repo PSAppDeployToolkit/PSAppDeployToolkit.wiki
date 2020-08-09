@@ -5,7 +5,7 @@
 
 Tests for an active local network connection, excluding wireless and virtual network adapters.
 
-SYNTAX
+## SYNAX
 
 Test-NetworkConnection \[\<CommonParameters\>\]
 

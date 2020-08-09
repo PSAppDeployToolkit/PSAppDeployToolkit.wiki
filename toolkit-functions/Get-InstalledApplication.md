@@ -5,7 +5,7 @@
 
 Retrieves information about installed applications.
 
-SYNTAX
+## SYNAX
 
 Get-InstalledApplication \[\[-Name\] \<String\[\]\>\] \[-Exact\] \[-WildCard\] \[-RegEx\] \[\[-ProductCode\] \<String\>\] \[-IncludeUpdatesAndHotfixes\] \[\<CommonParameters\>\]
 

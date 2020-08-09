@@ -5,7 +5,7 @@
 
 Search for an open window title and return details about the window.
 
-SYNTAX
+## SYNAX
 
 Get-WindowTitle -WindowTitle \<String\> \[-DisableFunctionLogging\] \[\<CommonParameters\>\]
 

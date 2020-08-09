@@ -5,7 +5,7 @@
 
 Copy a file or group of files to a destination path.
 
-SYNTAX
+## SYNAX
 
 Copy-File \[-Path\] \<String\[\]\> \[-Destination\] \<String\> \[-Recurse\] \[\[-ContinueOnError\] \<Boolean\>\] \[\[-ContinueFileCopyOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

@@ -5,7 +5,7 @@
 
 Displays a restart prompt with a countdown to a forced restart.
 
-SYNTAX
+## SYNAX
 
 Show-InstallationRestartPrompt \[\[-CountdownSeconds\] \<Int32\>\] \[\[-CountdownNoHideSeconds\] \<Int32\>\] \[-NoCountdown\] \[\<CommonParameters\>\]
 

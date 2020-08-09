@@ -5,7 +5,7 @@
 
 Creates a registry key name, value, and value data; it sets the same if it already exists.
 
-SYNTAX
+## SYNAX
 
 Set-RegistryKey \[-Key\] \<String\> \[\[-Name\] \<String\>\] \[\[-Value\] \<Object\>\] \[\[-Type\] {Unknown | String | ExpandString | Binary | DWord | MultiString | QWord | None}\] \[\[-SID\] \<String\>\]
 

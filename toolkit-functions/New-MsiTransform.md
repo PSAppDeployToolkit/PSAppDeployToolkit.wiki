@@ -5,7 +5,7 @@
 
 Create a transform file for an MSI database.
 
-SYNTAX
+## SYNAX
 
 New-MsiTransform \[-MsiPath\] \<String\> \[\[-ApplyTransformPath\] \<String\>\] \[\[-NewTransformPath\] \<String\>\] \[-TransformProperties\] \<Hashtable\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

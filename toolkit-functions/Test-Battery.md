@@ -5,7 +5,7 @@
 
 Tests whether the local machine is running on AC power or not.
 
-SYNTAX
+## SYNAX
 
 Test-Battery \[-PassThru\] \[\<CommonParameters\>\]
 

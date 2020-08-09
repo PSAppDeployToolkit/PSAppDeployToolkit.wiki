@@ -5,7 +5,7 @@
 
 Register or unregister a DLL file.
 
-SYNTAX
+## SYNAX
 
 Invoke-RegisterOrUnregisterDLL \[-FilePath\] \<String\> \[\[-DLLAction\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

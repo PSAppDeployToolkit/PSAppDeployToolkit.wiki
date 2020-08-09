@@ -5,7 +5,7 @@
 
 Gets the version of the specified file
 
-SYNTAX
+## SYNAX
 
 Get-FileVersion \[-File\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

@@ -7,7 +7,7 @@ Display a custom dialog box with optional title, buttons, icon and timeout.
 
 Show-InstallationPrompt is recommended over this function as it provides more customization and uses consistent branding with the other UI components.
 
-SYNTAX
+## SYNAX
 
 Show-DialogBox \[-Text\] \<String\> \[-Title \<String\>\] \[-Buttons \<String\>\] \[-DefaultButton \<String\>\] \[-Icon \<String\>\] \[-Timeout \<String\>\] \[-TopMost \<Boolean\>\] \[\<CommonParameters\>\]
 

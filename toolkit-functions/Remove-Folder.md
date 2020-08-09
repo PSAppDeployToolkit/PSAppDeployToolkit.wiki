@@ -5,7 +5,7 @@
 
 Remove folder and files if they exist.
 
-SYNTAX
+## SYNAX
 
 Remove-Folder \[-Path\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

@@ -5,7 +5,7 @@
 
 Displays a progress dialog in a separate thread with an updateable custom message.
 
-SYNTAX
+## SYNAX
 
 Show-InstallationProgress \[\[-StatusMessage\] \<String\>\] \[\[-WindowLocation\] \<String\>\] \[\[-TopMost\] \<Boolean\>\] \[\<CommonParameters\>\]
 

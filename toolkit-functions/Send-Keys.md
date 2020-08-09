@@ -5,7 +5,7 @@
 
 Send a sequence of keys to one or more application windows.
 
-SYNTAX
+## SYNAX
 
 Send-Keys \[\[-WindowTitle\] \<String\>\] \[\[-GetAllWindowTitles\]\] \[\[-WindowHandle\] \<IntPtr\>\] \[\[-Keys\] \<String\>\] \[\[-WaitSeconds\] \<Int32\>\] \[\<CommonParameters\>\]
 

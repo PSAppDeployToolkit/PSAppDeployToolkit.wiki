@@ -5,7 +5,7 @@
 
 Install all Microsoft Updates in a given directory.
 
-SYNTAX
+## SYNAX
 
 Install-MSUpdates \[-Directory\] \<String\> \[\<CommonParameters\>\]
 

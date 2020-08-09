@@ -5,7 +5,7 @@
 
 Tests whether PowerPoint is running in either fullscreen slideshow mode or presentation mode.
 
-SYNTAX
+## SYNAX
 
 Test-PowerPoint \[\<CommonParameters\>\]
 

@@ -5,7 +5,7 @@
 
 Creates a new .lnk or .url type shortcut
 
-SYNTAX
+## SYNAX
 
 New-Shortcut \[-Path\] \<String\> \[-TargetPath\] \<String\> \[\[-Arguments\] \<String\>\] \[\[-IconLocation\] \<String\>\] \[\[-IconIndex\] \<String\>\] \[\[-Description\] \<String\>\] \[\[-WorkingDirectory\] \<String\>\]
 

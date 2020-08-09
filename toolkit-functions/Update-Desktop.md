@@ -5,7 +5,7 @@
 
 Refresh the Windows Explorer Shell, which causes the desktop icons and the environment variables to be reloaded.
 
-SYNTAX
+## SYNAX
 
 Update-Desktop \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

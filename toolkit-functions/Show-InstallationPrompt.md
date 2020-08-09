@@ -5,7 +5,7 @@
 
 Displays a custom installation prompt with the toolkit branding and optional buttons.
 
-SYNTAX
+## SYNAX
 
 Show-InstallationPrompt \[\[-Title\] \<String\>\] \[\[-Message\] \<String\>\] \[\[-MessageAlignment\] \<String\>\] \[\[-ButtonRightText\] \<String\>\] \[\[-ButtonLeftText\] \<String\>\] \[\[-ButtonMiddleText\] \<String\>\]
 

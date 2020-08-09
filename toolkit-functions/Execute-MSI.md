@@ -5,7 +5,7 @@
 
 Executes msiexec.exe to perform the following actions for MSI & MSP files and MSI product codes: install, uninstall, patch, repair, active setup.
 
-SYNTAX
+## SYNAX
 
 Execute-MSI \[\[-Action\] \<String\>\] \[-Path\] \<String\> \[\[-Transform\] \<String\>\] \[\[-Parameters\] \<String\>\] \[\[-AddParameters\] \<String\>\] \[-SecureParameters\] \[\[-Patch\] \<String\>\] \[\[-LoggingOptions\]
 

@@ -5,7 +5,7 @@
 
 Converts the specified registry key path to a format that is compatible with built-in PowerShell cmdlets.
 
-SYNTAX
+## SYNAX
 
 Convert-RegistryPath \[-Key\] \<String\> \[\[-SID\] \<String\>\] \[\<CommonParameters\>\]
 

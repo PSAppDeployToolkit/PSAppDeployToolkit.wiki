@@ -5,7 +5,7 @@
 
 Retrieve all details for scheduled tasks on the local computer.
 
-SYNTAX
+## SYNAX
 
 Get-ScheduledTask \[\[-TaskName\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

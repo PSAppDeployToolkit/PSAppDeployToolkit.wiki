@@ -5,7 +5,7 @@
 
 Displays a balloon tip notification in the system tray.
 
-SYNTAX
+## SYNAX
 
 Show-BalloonTip \[-BalloonTipText\] \<String\> \[\[-BalloonTipTitle\] \<String\>\] \[\[-BalloonTipIcon\] {None | Info | Warning | Error}\] \[\[-BalloonTipTime\] \<Int32\>\] \[\<CommonParameters\>\]
 

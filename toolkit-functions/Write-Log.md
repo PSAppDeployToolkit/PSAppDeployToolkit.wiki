@@ -5,7 +5,7 @@
 
 Write messages to a log file in CMTrace.exe compatible format or Legacy text file format.
 
-SYNTAX
+## SYNAX
 
 Write-Log \[-Message\] \<String\[\]\> \[\[-Severity\] \<Int16\>\] \[\[-Source\] \<String\>\] \[\[-ScriptSection\] \<String\>\] \[\[-LogType\] \<String\>\] \[\[-LogFileDirectory\] \<String\>\] \[\[-LogFileName\] \<String\>\]
 

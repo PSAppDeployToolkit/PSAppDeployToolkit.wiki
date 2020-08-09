@@ -5,7 +5,7 @@
 
 Get the service startup mode.
 
-SYNTAX
+## SYNAX
 
 Get-ServiceStartMode \[-Name\] \<String\> \[\[-ComputerName\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

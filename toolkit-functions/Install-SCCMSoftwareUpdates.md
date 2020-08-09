@@ -5,7 +5,7 @@
 
 Scans for outstanding SCCM updates to be installed and installs the pending updates.
 
-SYNTAX
+## SYNAX
 
 Install-SCCMSoftwareUpdates \[\[-SoftwareUpdatesScanWaitInSeconds\] \<Int32\>\] \[\[-WaitForPendingUpdatesTimeout\] \<TimeSpan\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

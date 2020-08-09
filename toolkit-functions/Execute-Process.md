@@ -5,7 +5,7 @@
 
 Execute a process with optional arguments, working directory, window style.
 
-SYNTAX
+## SYNAX
 
 Execute-Process \[-Path\] \<String\> \[\[-Parameters\] \<String\[\]\>\] \[-SecureParameters\] \[\[-WindowStyle\] {Normal | Hidden | Minimized | Maximized}\] \[-CreateNoWindow\] \[\[-WorkingDirectory\] \<String\>\]
 

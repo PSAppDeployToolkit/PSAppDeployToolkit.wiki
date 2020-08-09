@@ -5,7 +5,7 @@
 
 Test whether a Microsoft Windows update is installed.
 
-SYNTAX
+## SYNAX
 
 Test-MSUpdates \[-KBNumber\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

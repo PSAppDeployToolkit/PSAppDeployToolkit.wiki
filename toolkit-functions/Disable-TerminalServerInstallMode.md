@@ -5,7 +5,7 @@
 
 Changes to user install mode for Remote Desktop Session Host/Citrix servers.
 
-SYNTAX
+## SYNAX
 
 Disable-TerminalServerInstallMode \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

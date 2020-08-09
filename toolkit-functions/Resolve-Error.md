@@ -5,7 +5,7 @@
 
 Enumerate error record details.
 
-SYNTAX
+## SYNAX
 
 Resolve-Error \[\[-ErrorRecord\] \<Array\>\] \[\[-Property\] \<String\[\]\>\] \[\[-GetErrorRecord\]\] \[\[-GetErrorInvocation\]\] \[\[-GetErrorException\]\] \[\[-GetErrorInnerException\]\] \[\<CommonParameters\>\]
 

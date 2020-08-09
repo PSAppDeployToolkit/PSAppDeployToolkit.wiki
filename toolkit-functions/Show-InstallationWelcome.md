@@ -5,7 +5,7 @@
 
 Show a welcome dialog prompting the user with information about the installation and actions to be performed before the installation can begin.
 
-SYNTAX
+## SYNAX
 
 Show-InstallationWelcome \[-CloseApps \<String\>\] \[-Silent\] \[-CloseAppsCountdown \<Int32\>\] \[-ForceCloseAppsCountdown \<Int32\>\] \[-PromptToSave\] \[-PersistPrompt\] \[-BlockExecution\] \[-AllowDefer\]
 

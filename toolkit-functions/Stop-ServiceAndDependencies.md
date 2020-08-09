@@ -5,7 +5,7 @@
 
 Stop Windows service and its dependencies.
 
-SYNTAX
+## SYNAX
 
 Stop-ServiceAndDependencies \[-Name\] \<String\> \[\[-ComputerName\] \<String\>\] \[-SkipServiceExistsTest\] \[-SkipDependentServices\] \[\[-PendingStatusWait\] \<TimeSpan\>\] \[-PassThru\] \[\[-ContinueOnError\]
 

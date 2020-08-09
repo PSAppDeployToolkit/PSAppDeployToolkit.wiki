@@ -5,7 +5,7 @@
 
 Get session details for all local and RDP logged on users.
 
-SYNTAX
+## SYNAX
 
 Get-LoggedOnUser \[\<CommonParameters\>\]
 

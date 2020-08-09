@@ -5,7 +5,7 @@
 
 Retrieves the free disk space in MB on a particular drive (defaults to system drive)
 
-SYNTAX
+## SYNAX
 
 Get-FreeDiskSpace \[\[-Drive\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

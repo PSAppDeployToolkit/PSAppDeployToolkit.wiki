@@ -5,7 +5,7 @@
 
 Check to see if a service exists.
 
-SYNTAX
+## SYNAX
 
 Test-ServiceExists \[-Name\] \<String\> \[\[-ComputerName\] \<String\>\] \[-PassThru\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

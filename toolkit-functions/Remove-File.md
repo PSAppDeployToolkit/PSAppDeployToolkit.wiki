@@ -5,7 +5,7 @@
 
 Removes one or more items from a given path on the filesystem.
 
-SYNTAX
+## SYNAX
 
 Remove-File -Path \<String\[\]\> \[-Recurse\] \[-ContinueOnError \<Boolean\>\] \[\<CommonParameters\>\]
 

@@ -5,7 +5,7 @@
 
 Pins or unpins a shortcut to the start menu or task bar.
 
-SYNTAX
+## SYNAX
 
 Set-PinnedApplication \[-Action\] \<String\> \[-FilePath\] \<String\> \[\<CommonParameters\>\]
 

@@ -5,7 +5,7 @@
 
 Get the User Profile Path, User Account Sid, and the User Account Name for all users that log onto the machine and also the Default User (which does not log on).
 
-SYNTAX
+## SYNAX
 
 Get-UserProfiles \[\[-ExcludeNTAccount\] \<String\[\]\>\] \[\[-ExcludeSystemProfiles\] \<Boolean\>\] \[-ExcludeDefaultUser\] \[\<CommonParameters\>\]
 

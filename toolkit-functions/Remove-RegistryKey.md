@@ -5,7 +5,7 @@
 
 Deletes the specified registry key or value.
 
-SYNTAX
+## SYNAX
 
 Remove-RegistryKey \[-Key\] \<String\> \[\[-Name\] \<String\>\] \[-Recurse\] \[\[-SID\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

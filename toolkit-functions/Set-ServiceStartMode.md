@@ -5,7 +5,7 @@
 
 Set the service startup mode.
 
-SYNTAX
+## SYNAX
 
 Set-ServiceStartMode \[-Name\] \<String\> \[\[-ComputerName\] \<String\>\] \[-StartMode\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

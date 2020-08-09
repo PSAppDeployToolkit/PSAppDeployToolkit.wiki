@@ -5,7 +5,7 @@
 
 Triggers SCCM to invoke the requested schedule task id.
 
-SYNTAX
+## SYNAX
 
 Invoke-SCCMTask \[-ScheduleID\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

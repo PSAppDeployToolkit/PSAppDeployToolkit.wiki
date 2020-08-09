@@ -5,7 +5,7 @@
 
 Parses an INI file and returns the value of the specified section and key.
 
-SYNTAX
+## SYNAX
 
 Get-IniValue \[-FilePath\] \<String\> \[-Section\] \<String\> \[-Key\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

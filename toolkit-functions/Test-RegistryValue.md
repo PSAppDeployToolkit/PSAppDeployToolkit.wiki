@@ -5,7 +5,7 @@
 
 Test if a registry value exists.
 
-SYNTAX
+## SYNAX
 
 Test-RegistryValue \[-Key\] \<Object\> \[-Value\] \<Object\> \[\[-SID\] \<String\>\] \[\<CommonParameters\>\]
 

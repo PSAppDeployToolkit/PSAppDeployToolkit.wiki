@@ -5,7 +5,7 @@
 
 Exit the script, perform cleanup actions, and pass an exit code to the parent process.
 
-SYNTAX
+## SYNAX
 
 Exit-Script \[\[-ExitCode\] \<Int32\>\] \[\<CommonParameters\>\]
 

@@ -5,7 +5,7 @@
 
 Get the pending reboot status on a local computer.
 
-SYNTAX
+## SYNAX
 
 Get-PendingReboot \[\<CommonParameters\>\]
 

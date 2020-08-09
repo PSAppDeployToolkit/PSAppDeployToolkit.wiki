@@ -5,7 +5,7 @@
 
 Updates the environment variables for the current PowerShell session with any environment variable changes that may have occurred during script execution.
 
-SYNTAX
+## SYNAX
 
 Update-SessionEnvironmentVariables \[-LoadLoggedOnUserEnvironmentVariables\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 

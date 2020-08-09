@@ -5,7 +5,7 @@
 
 Set current user registry settings for all current users and any new users in the future.
 
-SYNTAX
+## SYNAX
 
 Invoke-HKCURegistrySettingsForAllUsers \[-RegistrySettings\] \<ScriptBlock\> \[\[-UserProfiles\] \<PSObject\[\]\>\] \[\<CommonParameters\>\]
 
