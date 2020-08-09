@@ -37,7 +37,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Test-MSUpdates -KBNumber 'KB2549864'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Test-MSUpdates -examples".
 

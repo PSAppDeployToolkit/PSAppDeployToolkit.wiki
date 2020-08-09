@@ -135,7 +135,7 @@ Removes all versions of software that match the name "Java 8 Update"; however, i
 
 4\.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Remove-MSIApplications -examples".
 

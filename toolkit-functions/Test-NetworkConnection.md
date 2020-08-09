@@ -29,7 +29,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Test-NetworkConnection
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Test-NetworkConnection -examples".
 

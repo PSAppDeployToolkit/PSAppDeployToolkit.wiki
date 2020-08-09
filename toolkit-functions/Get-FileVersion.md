@@ -37,7 +37,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Get-FileVersion -File "$envProgramFilesX86\\Adobe\\Reader 11.0\\Reader\\AcroRd32.exe"
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Get-FileVersion -examples".
 

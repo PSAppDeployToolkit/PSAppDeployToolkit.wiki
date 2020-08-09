@@ -65,7 +65,7 @@ PS C:\\\>Send-Keys -WindowHandle (\[IntPtr\]17368294) -Key 'Hello world'
 
 Send the sequence of keys "Hello world" to the application with a Window Handle of '17368294'.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Send-Keys -examples".
 

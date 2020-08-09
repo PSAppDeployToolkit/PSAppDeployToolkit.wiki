@@ -75,7 +75,7 @@ Returns %ProgramFiles%\\Java instead of C:\\Program Files\\Java
 
 PS C:\\\>Get-RegistryKey -Key 'HKEY\_LOCAL\_MACHINE\\SOFTWARE\\Microsoft\\Example' -Value '(Default)'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Get-RegistryKey -examples".
 

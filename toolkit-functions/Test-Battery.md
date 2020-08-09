@@ -41,7 +41,7 @@ PS C:\\\>(Test-Battery -PassThru).IsLaptop
 
 Determines if the current system is a laptop or not.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Test-Battery -examples".
 

@@ -31,7 +31,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Execute-MSP -Path 'Adobe\_Reader\_11.0.3\_EN.msp'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Execute-MSP -examples".
 

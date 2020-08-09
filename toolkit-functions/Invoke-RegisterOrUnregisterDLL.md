@@ -55,7 +55,7 @@ PS C:\\\>Invoke-RegisterOrUnregisterDLL -FilePath "C:\\Test\\DcTLSFileToDMSComp.
 
 Register DLL file using the actual name of this function
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Invoke-RegisterOrUnregisterDLL -examples".
 

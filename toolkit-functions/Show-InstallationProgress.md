@@ -61,7 +61,7 @@ PS C:\\\>Show-InstallationProgress -StatusMessage "Installation in Progress...\`
 
 PS C:\\\>Show-InstallationProgress -StatusMessage 'Installation in Progress...' -WindowLocation 'BottomRight' -TopMost $false
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Show-InstallationProgress -examples".
 

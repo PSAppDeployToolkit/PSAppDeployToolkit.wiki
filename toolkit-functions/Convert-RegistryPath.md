@@ -45,7 +45,7 @@ PS C:\\\>Convert-RegistryPath -Key 'HKEY\_LOCAL\_MACHINE\\SOFTWARE\\Microsoft\\W
 
 PS C:\\\>Convert-RegistryPath -Key 'HKLM:SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{1AD147D0-BE0E-3D6C-AC11-64F6DC4163F1}'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Convert-RegistryPath -examples".
 

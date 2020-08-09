@@ -55,7 +55,7 @@ PS C:\\\>Remove-RegistryKey -Key 'HKEY\_CURRENT\_USER\\Software\\Microsoft\\Wind
 
 PS C:\\\>Remove-RegistryKey -Key 'HKLM:SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run' -Name 'RunAppInstall'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Remove-RegistryKey -examples".
 

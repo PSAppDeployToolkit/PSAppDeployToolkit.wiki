@@ -71,7 +71,7 @@ PS C:\\\>\[hashtable\]$TransformProperties = {
 
 New-MsiTransform -MsiPath 'C:\\Temp\\PSADTInstall.msi' -TransformProperties $TransformProperties
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help New-MsiTransform -examples".
 

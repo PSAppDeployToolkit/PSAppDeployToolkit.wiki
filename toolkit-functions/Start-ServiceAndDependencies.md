@@ -59,7 +59,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Start-ServiceAndDependencies -Name 'wuauserv'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Start-ServiceAndDependencies -examples".
 

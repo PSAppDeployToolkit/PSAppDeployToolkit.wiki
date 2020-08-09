@@ -33,7 +33,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Enable-TerminalServerInstall
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Enable-TerminalServerInstallMode -examples".
 

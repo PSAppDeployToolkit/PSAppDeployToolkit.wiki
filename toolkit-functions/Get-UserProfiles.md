@@ -55,7 +55,7 @@ PS C:\\\>\[string\[\]\]$ProfilePaths = Get-UserProfiles | Select-Object -ExpandP
 
 Returns the user profile path for each user on the system. This information can then be used to make modifications under the user profile on the filesystem.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Get-UserProfiles -examples".
 

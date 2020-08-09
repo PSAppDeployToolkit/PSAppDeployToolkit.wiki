@@ -43,7 +43,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Test-RegistryValue -Key 'HKLM:SYSTEM\\CurrentControlSet\\Control\\Session Manager' -Value 'PendingFileRenameOperations'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Test-RegistryValue -examples".
 

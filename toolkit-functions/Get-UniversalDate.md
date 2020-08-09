@@ -45,7 +45,7 @@ PS C:\\\>Get-UniversalDate -DateTime '25/08/2013'
 
 Returns the date for the current culture in a universal sortable date time pattern.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Get-UniversalDate -examples".
 

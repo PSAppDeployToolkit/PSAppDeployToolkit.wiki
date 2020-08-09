@@ -33,7 +33,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Update-Desktop
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Update-Desktop -examples".
 

@@ -77,7 +77,7 @@ PS C:\\\>New-Shortcut -Path "$envProgramData\\Microsoft\\Windows\\Start Menu\\My
 
 \-Description 'Notepad' -WorkingDirectory "$envHomeDrive\\$envHomePath"
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help New-Shortcut -examples".
 

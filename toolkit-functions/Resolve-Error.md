@@ -67,7 +67,7 @@ PS C:\\\>Resolve-Error -Property InnerException
 
 PS C:\\\>Resolve-Error -GetErrorInvocation:$false
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Resolve-Error -examples".
 

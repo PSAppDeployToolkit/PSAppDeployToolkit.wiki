@@ -33,7 +33,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Update-GroupPolicy
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Update-GroupPolicy -examples".
 

@@ -53,7 +53,7 @@ PS C:\\\>(Get-PendingReboot).IsSystemRebootPending
 
 Returns boolean value determining whether or not there is a pending reboot operation.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Get-PendingReboot -examples".
 

@@ -45,7 +45,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Set-ServiceStartMode -Name 'wuauserv' -StartMode 'Automatic (Delayed Start)'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Set-ServiceStartMode -examples".
 

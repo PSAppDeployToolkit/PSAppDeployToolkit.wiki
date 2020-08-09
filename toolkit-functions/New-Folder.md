@@ -37,7 +37,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>New-Folder -Path "$envWinDir\\System32"
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help New-Folder -examples".
 

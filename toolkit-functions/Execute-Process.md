@@ -109,7 +109,7 @@ PS C:\\\>Execute-Process -Path 'setup.exe' -Parameters "/s /v\`"ALLUSERS=1 /qn /
 
 Launch InstallShield "setup.exe" with embedded MSI and force log files to the logging folder.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Execute-Process -examples".
 

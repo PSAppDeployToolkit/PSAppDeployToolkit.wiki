@@ -45,7 +45,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Get-IniValue -FilePath "$envProgramFilesX86\\IBM\\Notes\\notes.ini" -Section 'Notes' -Key 'KeyFileName'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Get-IniValue -examples".
 

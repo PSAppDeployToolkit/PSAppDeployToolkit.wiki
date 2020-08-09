@@ -37,7 +37,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Remove-Folder -Path "$envWinDir\\Downloaded Program Files"
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Remove-Folder -examples".
 

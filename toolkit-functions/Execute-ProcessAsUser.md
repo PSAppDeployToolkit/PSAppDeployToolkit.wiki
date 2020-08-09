@@ -77,7 +77,7 @@ PS C:\\\>Execute-ProcessAsUser -Path "$PSHOME\\powershell.exe" -Parameters "-Com
 
 Execute process under a user account by using the default active logged in user that was detected when the toolkit was launched.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Execute-ProcessAsUser -examples".
 

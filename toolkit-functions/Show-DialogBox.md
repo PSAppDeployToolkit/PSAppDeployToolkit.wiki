@@ -65,7 +65,7 @@ PS C:\\\>Show-DialogBox -Title 'Installation Notice' -Text 'Installation will ta
 
 'Exclamation' -Timeout 600 -Topmost $false
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Show-DialogBox -examples".
 

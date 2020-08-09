@@ -89,7 +89,7 @@ PS C:\\\>Write-Log -Message "Installing patch MS15-031" -Source 'Add-Patch' -Log
 
 PS C:\\\>Write-Log -Message "Script is running on Windows 8" -Source 'Test-ValidOS' -LogType 'Legacy'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Write-Log -examples".
 

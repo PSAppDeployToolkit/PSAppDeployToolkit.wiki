@@ -61,7 +61,7 @@ PS C:\\\>Get-WindowTitle -GetAllWindowTitles | Where-Object { $\_.ParentProcess 
 
 Get details for all windows belonging to Microsoft Word process with name "WINWORD".
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Get-WindowTitle -examples".
 

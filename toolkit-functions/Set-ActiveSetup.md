@@ -99,7 +99,7 @@ PS C:\\\>Set-ActiveSetup -Key 'ProgramUserConfig' -PurgeActiveSetupKey
 
 Deletes "ProgramUserConfig" active setup entry from all registry hives.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Set-ActiveSetup -examples".
 

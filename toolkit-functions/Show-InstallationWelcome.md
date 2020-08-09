@@ -189,7 +189,7 @@ Allow the user to defer the installation a maximum of 10 times or until the dead
 
 When deferral expires, prompt the user to close the applications and automatically close them after 10 minutes.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Show-InstallationWelcome -examples".
 

@@ -55,7 +55,7 @@ PS C:\\\>Copy-File -Path "$dirSupportFiles\\\*.\*" -Destination "$envTemp\\tempf
 
 Copy all of the files in a folder to a destination folder.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Copy-File -examples".
 

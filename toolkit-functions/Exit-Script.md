@@ -37,7 +37,7 @@ PS C:\\\>Exit-Script -ExitCode 0
 
 PS C:\\\>Exit-Script -ExitCode 1618
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Exit-Script -examples".
 

@@ -53,7 +53,7 @@ PS C:\\\>Test-ServiceExists -Name 'testservice' -PassThru | Where-Object { $\_ }
 
 Check if a service exists and then delete it by using the -PassThru parameter.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Test-ServiceExists -examples".
 

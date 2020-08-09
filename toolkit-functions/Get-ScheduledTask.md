@@ -51,7 +51,7 @@ PS C:\\\>Get-ScheduledTask | Select-Object -Property TaskName
 
 To display a list of all scheduled task names.
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Get-ScheduledTask -examples".
 

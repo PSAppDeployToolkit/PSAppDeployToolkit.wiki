@@ -41,7 +41,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Update-SessionEnvironmentVariables
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Update-SessionEnvironmentVariables -examples".
 

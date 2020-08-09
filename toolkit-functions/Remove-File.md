@@ -51,7 +51,7 @@ PS C:\\\>Remove-File -Path 'C:\\Windows\\Downloaded Program Files\\Temp.inf'
 
 PS C:\\\>Remove-File -LiteralPath 'C:\\Windows\\Downloaded Program Files' -Recurse
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Remove-File -examples".
 

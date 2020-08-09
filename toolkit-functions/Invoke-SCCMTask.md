@@ -49,7 +49,7 @@ PS C:\\\>Invoke-SCCMTask 'SoftwareUpdatesScan'
 
 PS C:\\\>Invoke-SCCMTask
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Invoke-SCCMTask -examples".
 

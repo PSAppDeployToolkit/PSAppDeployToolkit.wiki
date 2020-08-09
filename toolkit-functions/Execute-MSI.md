@@ -121,7 +121,7 @@ PS C:\\\>Execute-MSI -Action 'Patch' -Path 'Adobe\_Reader\_11.0.3\_EN.msp'
 
 Installs an MSP
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Execute-MSI -examples".
 

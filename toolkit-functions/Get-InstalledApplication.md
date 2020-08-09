@@ -59,7 +59,7 @@ PS C:\\\>Get-InstalledApplication -Name 'Adobe Flash'
 
 PS C:\\\>Get-InstalledApplication -ProductCode '{1AD147D0-BE0E-3D6C-AC11-64F6DC4163F1}'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Get-InstalledApplication -examples".
 

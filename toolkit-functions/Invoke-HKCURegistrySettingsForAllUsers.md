@@ -53,7 +53,7 @@ Set-RegistryKey -Key 'HKCU\\Software\\Microsoft\\Office\\14.0\\Common' -Name 'up
 
 Invoke-HKCURegistrySettingsForAllUsers -RegistrySettings $HKCURegistrySettings
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Invoke-HKCURegistrySettingsForAllUsers -examples".
 

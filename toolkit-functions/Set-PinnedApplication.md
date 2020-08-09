@@ -43,7 +43,7 @@ PS C:\\\>Set-PinnedApplication -Action 'PintoStartMenu' -FilePath "$envProgramFi
 
 PS C:\\\>Set-PinnedApplication -Action 'UnpinfromTaskbar' -FilePath "$envProgramFilesX86\\IBM\\Lotus\\Notes\\notes.exe"
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Set-PinnedApplication -examples".
 

@@ -87,7 +87,7 @@ PS C:\\\>Show-InstallationPrompt -Title 'Funny Prompt' -Message 'How are you fee
 
 PS C:\\\>Show-InstallationPrompt -Message 'You can customize text to appear at the end of an install, or remove it completely for unattended installations.' -Icon Information -NoWait
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Show-InstallationPrompt -examples".
 

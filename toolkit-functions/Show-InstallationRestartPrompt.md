@@ -47,7 +47,7 @@ PS C:\\\>Show-InstallationRestartPrompt -Countdownseconds 600 -CountdownNoHideSe
 
 PS C:\\\>Show-InstallationRestartPrompt -NoCountdown
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Show-InstallationRestartPrompt -examples".
 

@@ -77,7 +77,7 @@ PS C:\\\>Set-RegistryKey -Key 'HKCU\\Software\\Microsoft\\Example' -Name 'Data' 
 
 PS C:\\\>Set-RegistryKey -Key 'HKEY\_LOCAL\_MACHINE\\SOFTWARE\\Microsoft\\Example' -Value '(Default)'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Set-RegistryKey -examples".
 

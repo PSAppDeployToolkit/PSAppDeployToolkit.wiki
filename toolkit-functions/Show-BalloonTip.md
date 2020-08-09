@@ -49,7 +49,7 @@ PS C:\\\>Show-BalloonTip -BalloonTipText 'Installation Started' -BalloonTipTitle
 
 PS C:\\\>Show-BalloonTip -BalloonTipIcon 'Info' -BalloonTipText 'Installation Started' -BalloonTipTitle 'Application Name' -BalloonTipTime 1000
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Show-BalloonTip -examples".
 

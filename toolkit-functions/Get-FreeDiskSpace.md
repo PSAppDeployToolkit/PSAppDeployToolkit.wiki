@@ -37,7 +37,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 PS C:\\\>Get-FreeDiskSpace -Drive 'C:'
 
-REMARKS
+## REMARKS
 
 To see the examples, type: "get-help Get-FreeDiskSpace -examples".
 
