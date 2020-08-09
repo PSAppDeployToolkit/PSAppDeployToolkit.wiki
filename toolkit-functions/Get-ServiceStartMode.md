@@ -1,13 +1,12 @@
-<!-- order:36 -->
 # Get-ServiceStartMode
 
 ## SYNOPSIS
 
 Get the service startup mode.
 
-## SYNAX
+## SYNTAX
 
-Get-ServiceStartMode \[-Name\] \<String\> \[\[-ComputerName\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
+ `Get-ServiceStartMode [-Name] <String> [[-ComputerName] <String>] [[-ContinueOnError] <Boolean>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -15,19 +14,19 @@ Get the service startup mode.
 
 ## PARAMETERS
 
-\-Name \<String\>
+`-Name <String>`
 
 Specify the name of the service.
 
-\-ComputerName \<String\>
+`-ComputerName <String>`
 
 Specify the name of the computer. Default is: the local computer.
 
-\-ContinueOnError \<Boolean\>
+`-ContinueOnError <Boolean>`
 
 Continue if an error is encountered. Default is: $true.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -37,16 +36,16 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Get-ServiceStartMode -Name 'wuauserv'
+`PS C:>Get-ServiceStartMode -Name 'wuauserv'`
 
 ## REMARKS
 
-To see the examples, type: "get-help Get-ServiceStartMode -examples".
+To see the examples, type: `Get-Help Get-ServiceStartMode -Examples`.
 
-For more information, type: "get-help Get-ServiceStartMode -detailed".
+For more information, type: `Get-Help Get-ServiceStartMode -Detailed`.
 
-For technical information, type: "get-help Get-ServiceStartMode -full".
+For technical information, type: `Get-Help Get-ServiceStartMode -Full`.
 
-For online help, type: "get-help Get-ServiceStartMode -online"
+For online help, type: `Get-Help Get-ServiceStartMode -Online`

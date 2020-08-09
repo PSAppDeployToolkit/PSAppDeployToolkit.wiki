@@ -1,13 +1,12 @@
-<!-- order:71 -->
 # Test-RegistryValue
 
 ## SYNOPSIS
 
 Test if a registry value exists.
 
-## SYNAX
+## SYNTAX
 
-Test-RegistryValue \[-Key\] \<Object\> \[-Value\] \<Object\> \[\[-SID\] \<String\>\] \[\<CommonParameters\>\]
+ `Test-RegistryValue [-Key] <Object> [-Value] <Object> [[-SID] <String>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -15,21 +14,21 @@ Checks a registry key path to see if it has a value with a given name. Can corre
 
 ## PARAMETERS
 
-\-Key \<Object\>
+\-Key <Object>
 
 Path of the registry key.
 
-\-Value \<Object\>
+\-Value <Object>
 
 Specify the registry key value to check the existence of.
 
-\-SID \<String\>
+`-SID <String>`
 
-The security identifier (SID) for a user. Specifying this parameter will convert a HKEY\_CURRENT\_USER registry key to the HKEY\_USERS\\$SID format.
+The security identifier (SID) for a user. Specifying this parameter will convert a HKEY_CURRENT_USER registry key to the HKEY_USERS\$SID format.
 
 Specify this parameter from the Invoke-HKCURegistrySettingsForAllUsers function to read/edit HKCU registry settings for all users on the system.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -39,16 +38,16 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Test-RegistryValue -Key 'HKLM:SYSTEM\\CurrentControlSet\\Control\\Session Manager' -Value 'PendingFileRenameOperations'
+`PS C:>Test-RegistryValue -Key 'HKLM:SYSTEM\CurrentControlSet\Control\Session Manager' -Value 'PendingFileRenameOperations'`
 
 ## REMARKS
 
-To see the examples, type: "get-help Test-RegistryValue -examples".
+To see the examples, type: `Get-Help Test-RegistryValue -Examples`.
 
-For more information, type: "get-help Test-RegistryValue -detailed".
+For more information, type: `Get-Help Test-RegistryValue -Detailed`.
 
-For technical information, type: "get-help Test-RegistryValue -full".
+For technical information, type: `Get-Help Test-RegistryValue -Full`.
 
-For online help, type: "get-help Test-RegistryValue -online"
+For online help, type: `Get-Help Test-RegistryValue -Online`

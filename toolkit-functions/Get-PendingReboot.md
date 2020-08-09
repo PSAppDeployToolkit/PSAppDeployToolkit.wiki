@@ -1,13 +1,12 @@
-<!-- order:33 -->
 # Get-PendingReboot
 
 ## SYNOPSIS
 
 Get the pending reboot status on a local computer.
 
-## SYNAX
+## SYNTAX
 
-Get-PendingReboot \[\<CommonParameters\>\]
+ `Get-PendingReboot [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -25,7 +24,7 @@ e) Pending File Rename Operations (XP, Windows 2003 / 2008)
 
 ## PARAMETERS
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -35,9 +34,9 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Get-PendingReboot
+`PS C:>Get-PendingReboot`
 
 Returns custom object with following properties:
 
@@ -47,18 +46,18 @@ PendingFileRenameOperations, ErrorMsg
 
 \*Notes: ErrorMsg only contains something if an error occurred
 
-\-------------------------- EXAMPLE 2 --------------------------
+-------------------------- EXAMPLE 2 --------------------------
 
-PS C:\\\>(Get-PendingReboot).IsSystemRebootPending
+`PS C:>(Get-PendingReboot).IsSystemRebootPending`
 
 Returns boolean value determining whether or not there is a pending reboot operation.
 
 ## REMARKS
 
-To see the examples, type: "get-help Get-PendingReboot -examples".
+To see the examples, type: `Get-Help Get-PendingReboot -Examples`.
 
-For more information, type: "get-help Get-PendingReboot -detailed".
+For more information, type: `Get-Help Get-PendingReboot -Detailed`.
 
-For technical information, type: "get-help Get-PendingReboot -full".
+For technical information, type: `Get-Help Get-PendingReboot -Full`.
 
-For online help, type: "get-help Get-PendingReboot -online"
+For online help, type: `Get-Help Get-PendingReboot -Online`

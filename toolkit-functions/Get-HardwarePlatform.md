@@ -1,13 +1,12 @@
-<!-- order:29 -->
-#  Get-HardwarePlatform
+# Get-HardwarePlatform
 
 ## SYNOPSIS
 
 Retrieves information about the hardware platform (physical or virtual)
 
-## SYNAX
+## SYNTAX
 
-Get-HardwarePlatform \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
+ `Get-HardwarePlatform [[-ContinueOnError] <Boolean>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -15,11 +14,11 @@ Retrieves information about the hardware platform (physical or virtual)
 
 ## PARAMETERS
 
-\-ContinueOnError \<Boolean\>
+`-ContinueOnError <Boolean>`
 
 Continue if an error is encountered. Default is: $true.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -29,16 +28,16 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Get-HardwarePlatform
+`PS C:>Get-HardwarePlatform`
 
 ## REMARKS
 
-To see the examples, type: "get-help Get-HardwarePlatform -examples".
+To see the examples, type: `Get-Help Get-HardwarePlatform -Examples`.
 
-For more information, type: "get-help Get-HardwarePlatform -detailed".
+For more information, type: `Get-Help Get-HardwarePlatform -Detailed`.
 
-For technical information, type: "get-help Get-HardwarePlatform -full".
+For technical information, type: `Get-Help Get-HardwarePlatform -Full`.
 
-For online help, type: "get-help Get-HardwarePlatform -online"
+For online help, type: `Get-Help Get-HardwarePlatform -Online`

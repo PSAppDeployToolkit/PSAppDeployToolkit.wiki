@@ -1,13 +1,12 @@
-<!-- order:42 -->
 # Invoke-HKCURegistrySettingsForAllUsers
 
 ## SYNOPSIS
 
 Set current user registry settings for all current users and any new users in the future.
 
-## SYNAX
+## SYNTAX
 
-Invoke-HKCURegistrySettingsForAllUsers \[-RegistrySettings\] \<ScriptBlock\> \[\[-UserProfiles\] \<PSObject\[\]\>\] \[\<CommonParameters\>\]
+ `Invoke-HKCURegistrySettingsForAllUsers [-RegistrySettings] <ScriptBlock> [[-UserProfiles] <PSObject[]>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -23,15 +22,15 @@ The advantage of using this function over ActiveSetup is that a user does not ha
 
 ## PARAMETERS
 
-\-RegistrySettings \<ScriptBlock\>
+\-RegistrySettings <ScriptBlock>
 
 Script block which contains HKCU registry settings which should be modified for all users on the system. Must specify the -SID parameter for all HKCU settings.
 
-\-UserProfiles \<PSObject\[\]\>
+\-UserProfiles <PSObject[]>
 
 Specify the user profiles to modify HKCU registry settings for. Default is all user profiles except for system profiles.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -41,13 +40,13 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>\[scriptblock\]$HKCURegistrySettings = {
+`PS C:>[scriptblock]$HKCURegistrySettings = {`
 
-Set-RegistryKey -Key 'HKCU\\Software\\Microsoft\\Office\\14.0\\Common' -Name 'qmenable' -Value 0 -Type DWord -SID $UserProfile.SID
+Set-RegistryKey -Key 'HKCU\Software\Microsoft\Office\14.0\Common' -Name 'qmenable' -Value 0 -Type DWord -SID $UserProfile.SID
 
-Set-RegistryKey -Key 'HKCU\\Software\\Microsoft\\Office\\14.0\\Common' -Name 'updatereliabilitydata' -Value 1 -Type DWord -SID $UserProfile.SID
+Set-RegistryKey -Key 'HKCU\Software\Microsoft\Office\14.0\Common' -Name 'updatereliabilitydata' -Value 1 -Type DWord -SID $UserProfile.SID
 
 }
 
@@ -55,10 +54,10 @@ Invoke-HKCURegistrySettingsForAllUsers -RegistrySettings $HKCURegistrySettings
 
 ## REMARKS
 
-To see the examples, type: "get-help Invoke-HKCURegistrySettingsForAllUsers -examples".
+To see the examples, type: `Get-Help Invoke-HKCURegistrySettingsForAllUsers -Examples`.
 
-For more information, type: "get-help Invoke-HKCURegistrySettingsForAllUsers -detailed".
+For more information, type: `Get-Help Invoke-HKCURegistrySettingsForAllUsers -Detailed`.
 
-For technical information, type: "get-help Invoke-HKCURegistrySettingsForAllUsers -full".
+For technical information, type: `Get-Help Invoke-HKCURegistrySettingsForAllUsers -Full`.
 
-For online help, type: "get-help Invoke-HKCURegistrySettingsForAllUsers -online"
+For online help, type: `Get-Help Invoke-HKCURegistrySettingsForAllUsers -Online`

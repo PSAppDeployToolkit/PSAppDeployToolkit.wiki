@@ -1,13 +1,12 @@
-<!-- order:44 -->
 # Invoke-SCCMTask
 
 ## SYNOPSIS
 
 Triggers SCCM to invoke the requested schedule task id.
 
-## SYNAX
+## SYNTAX
 
-Invoke-SCCMTask \[-ScheduleID\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
+ `Invoke-SCCMTask [-ScheduleID] <String> [[-ContinueOnError] <Boolean>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -15,7 +14,7 @@ Triggers SCCM to invoke the requested schedule task id.
 
 ## PARAMETERS
 
-\-ScheduleID \<String\>
+`-ScheduleID <String>`
 
 Name of the schedule id to trigger.
 
@@ -27,11 +26,11 @@ PeerDistributionPointProvisioning, ComplianceIntervalEnforcement, SoftwareUpdate
 
 SoftwareUpdatesScan, AMTProvisionCycle, UpdateStorePolicy, StateSystemBulkSend, ApplicationManagerPolicyAction, PowerManagementStartSummarizer
 
-\-ContinueOnError \<Boolean\>
+`-ContinueOnError <Boolean>`
 
 Continue if an error is encountered. Default is: $true.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -41,20 +40,20 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Invoke-SCCMTask 'SoftwareUpdatesScan'
+`PS C:>Invoke-SCCMTask 'SoftwareUpdatesScan'`
 
-\-------------------------- EXAMPLE 2 --------------------------
+-------------------------- EXAMPLE 2 --------------------------
 
-PS C:\\\>Invoke-SCCMTask
+`PS C:>Invoke-SCCMTask`
 
 ## REMARKS
 
-To see the examples, type: "get-help Invoke-SCCMTask -examples".
+To see the examples, type: `Get-Help Invoke-SCCMTask -Examples`.
 
-For more information, type: "get-help Invoke-SCCMTask -detailed".
+For more information, type: `Get-Help Invoke-SCCMTask -Detailed`.
 
-For technical information, type: "get-help Invoke-SCCMTask -full".
+For technical information, type: `Get-Help Invoke-SCCMTask -Full`.
 
-For online help, type: "get-help Invoke-SCCMTask -online"
+For online help, type: `Get-Help Invoke-SCCMTask -Online`

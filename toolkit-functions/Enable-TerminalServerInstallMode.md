@@ -1,13 +1,12 @@
-<!-- order:21 -->
 # Enable-TerminalServerInstallMode
 
 ## SYNOPSIS
 
 Changes to user install mode for Remote Desktop Session Host/Citrix servers.
 
-## SYNAX
+## SYNTAX
 
-Enable-TerminalServerInstallMode \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
+ `Enable-TerminalServerInstallMode [[-ContinueOnError] <Boolean>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -15,11 +14,11 @@ Changes to user install mode for Remote Desktop Session Host/Citrix servers.
 
 ## PARAMETERS
 
-\-ContinueOnError \<Boolean\>
+`-ContinueOnError <Boolean>`
 
 Continue if an error is encountered. Default is: $true.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -29,16 +28,16 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Enable-TerminalServerInstall
+`PS C:>Enable-TerminalServerInstall`
 
 ## REMARKS
 
-To see the examples, type: "get-help Enable-TerminalServerInstallMode -examples".
+To see the examples, type: `Get-Help Enable-TerminalServerInstallMode -Examples`.
 
-For more information, type: "get-help Enable-TerminalServerInstallMode -detailed".
+For more information, type: `Get-Help Enable-TerminalServerInstallMode -Detailed`.
 
-For technical information, type: "get-help Enable-TerminalServerInstallMode -full".
+For technical information, type: `Get-Help Enable-TerminalServerInstallMode -Full`.
 
-For online help, type: "get-help Enable-TerminalServerInstallMode -online"
+For online help, type: `Get-Help Enable-TerminalServerInstallMode -Online`

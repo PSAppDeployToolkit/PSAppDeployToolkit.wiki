@@ -1,13 +1,12 @@
-<!-- order:61 -->
 # Show-InstallationProgress
 
 ## SYNOPSIS
 
 Displays a progress dialog in a separate thread with an updateable custom message.
 
-## SYNAX
+## SYNTAX
 
-Show-InstallationProgress \[\[-StatusMessage\] \<String\>\] \[\[-WindowLocation\] \<String\>\] \[\[-TopMost\] \<Boolean\>\] \[\<CommonParameters\>\]
+ `Show-InstallationProgress [[-StatusMessage] <String>] [[-WindowLocation] <String>] [[-TopMost] <Boolean>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -21,19 +20,19 @@ configuration).
 
 ## PARAMETERS
 
-\-StatusMessage \<String\>
+`-StatusMessage <String>`
 
 The status message to be displayed. The default status message is taken from the XML configuration file.
 
-\-WindowLocation \<String\>
+`-WindowLocation <String>`
 
 The location of the progress window. Default: just below top, centered.
 
-\-TopMost \<Boolean\>
+`-TopMost <Boolean>`
 
 Specifies whether the progress window should be topmost. Default: $true.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -43,30 +42,30 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Show-InstallationProgress
+`PS C:>Show-InstallationProgress`
 
 Uses the default status message from the XML configuration file.
 
-\-------------------------- EXAMPLE 2 --------------------------
+-------------------------- EXAMPLE 2 --------------------------
 
-PS C:\\\>Show-InstallationProgress -StatusMessage 'Installation in Progress...'
+`PS C:>Show-InstallationProgress -StatusMessage 'Installation in Progress...'`
 
-\-------------------------- EXAMPLE 3 --------------------------
+-------------------------- EXAMPLE 3 --------------------------
 
-PS C:\\\>Show-InstallationProgress -StatusMessage "Installation in Progress...\`nThe installation may take 20 minutes to complete."
+`PS C:>Show-InstallationProgress -StatusMessage "Installation in Progress...\`nThe installation may take 20 minutes to complete."`
 
-\-------------------------- EXAMPLE 4 --------------------------
+-------------------------- EXAMPLE 4 --------------------------
 
-PS C:\\\>Show-InstallationProgress -StatusMessage 'Installation in Progress...' -WindowLocation 'BottomRight' -TopMost $false
+`PS C:>Show-InstallationProgress -StatusMessage 'Installation in Progress...' -WindowLocation 'BottomRight' -TopMost $false`
 
 ## REMARKS
 
-To see the examples, type: "get-help Show-InstallationProgress -examples".
+To see the examples, type: `Get-Help Show-InstallationProgress -Examples`.
 
-For more information, type: "get-help Show-InstallationProgress -detailed".
+For more information, type: `Get-Help Show-InstallationProgress -Detailed`.
 
-For technical information, type: "get-help Show-InstallationProgress -full".
+For technical information, type: `Get-Help Show-InstallationProgress -Full`.
 
-For online help, type: "get-help Show-InstallationProgress -online"
+For online help, type: `Get-Help Show-InstallationProgress -Online`

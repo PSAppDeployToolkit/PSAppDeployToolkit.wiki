@@ -1,15 +1,14 @@
-<!-- order:65 -->
 # Start-ServiceAndDependencies
 
 ## SYNOPSIS
 
 Start Windows service and its dependencies.
 
-## SYNAX
+## SYNTAX
 
-Start-ServiceAndDependencies \[-Name\] \<String\> \[\[-ComputerName\] \<String\>\] \[-SkipServiceExistsTest\] \[-SkipDependentServices\] \[\[-PendingStatusWait\] \<TimeSpan\>\] \[-PassThru\] \[\[-ContinueOnError\]
+ `Start-ServiceAndDependencies [-Name] <String> [[-ComputerName] <String>] [-SkipServiceExistsTest] [-SkipDependentServices] [[-PendingStatusWait] <TimeSpan>] [-PassThru] [[-ContinueOnError]`
 
-\<Boolean\>\] \[\<CommonParameters\>\]
+<Boolean>] [<CommonParameters>]
 
 ## DESCRIPTION
 
@@ -17,35 +16,35 @@ Start Windows service and its dependencies.
 
 ## PARAMETERS
 
-\-Name \<String\>
+`-Name <String>`
 
 Specify the name of the service.
 
-\-ComputerName \<String\>
+`-ComputerName <String>`
 
 Specify the name of the computer. Default is: the local computer.
 
-\-SkipServiceExistsTest \[\<SwitchParameter\>\]
+\-SkipServiceExistsTest [<SwitchParameter>]
 
 Choose to skip the test to check whether or not the service exists if it was already done outside of this function.
 
-\-SkipDependentServices \[\<SwitchParameter\>\]
+\-SkipDependentServices [<SwitchParameter>]
 
 Choose to skip checking for and starting dependent services. Default is: $false.
 
-\-PendingStatusWait \<TimeSpan\>
+\-PendingStatusWait <TimeSpan>
 
 The amount of time to wait for a service to get out of a pending state before continuing. Default is 60 seconds.
 
-\-PassThru \[\<SwitchParameter\>\]
+\-PassThru [<SwitchParameter>]
 
 Return the System.ServiceProcess.ServiceController service object.
 
-\-ContinueOnError \<Boolean\>
+`-ContinueOnError <Boolean>`
 
 Continue if an error is encountered. Default is: $true.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -55,16 +54,16 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Start-ServiceAndDependencies -Name 'wuauserv'
+`PS C:>Start-ServiceAndDependencies -Name 'wuauserv'`
 
 ## REMARKS
 
-To see the examples, type: "get-help Start-ServiceAndDependencies -examples".
+To see the examples, type: `Get-Help Start-ServiceAndDependencies -Examples`.
 
-For more information, type: "get-help Start-ServiceAndDependencies -detailed".
+For more information, type: `Get-Help Start-ServiceAndDependencies -Detailed`.
 
-For technical information, type: "get-help Start-ServiceAndDependencies -full".
+For technical information, type: `Get-Help Start-ServiceAndDependencies -Full`.
 
-For online help, type: "get-help Start-ServiceAndDependencies -online"
+For online help, type: `Get-Help Start-ServiceAndDependencies -Online`

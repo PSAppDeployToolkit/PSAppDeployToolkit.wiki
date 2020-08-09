@@ -1,15 +1,14 @@
-<!-- order:39 -->
 # Get-WindowTitle
 
 ## SYNOPSIS
 
 Search for an open window title and return details about the window.
 
-## SYNAX
+## SYNTAX
 
-Get-WindowTitle -WindowTitle \<String\> \[-DisableFunctionLogging\] \[\<CommonParameters\>\]
+ `Get-WindowTitle -WindowTitle <String> [-DisableFunctionLogging] [<CommonParameters>]`
 
-Get-WindowTitle -GetAllWindowTitles \[-DisableFunctionLogging\] \[\<CommonParameters\>\]
+Get-WindowTitle -GetAllWindowTitles [-DisableFunctionLogging] [<CommonParameters>]
 
 ## DESCRIPTION
 
@@ -21,19 +20,19 @@ Function does not work in SYSTEM context unless launched with "psexec.exe -s -i"
 
 ## PARAMETERS
 
-\-WindowTitle \<String\>
+`-WindowTitle <String>`
 
 The title of the application window to search for using regex matching.
 
-\-GetAllWindowTitles \[\<SwitchParameter\>\]
+\-GetAllWindowTitles [<SwitchParameter>]
 
 Get titles for all open windows on the system.
 
-\-DisableFunctionLogging \[\<SwitchParameter\>\]
+\-DisableFunctionLogging [<SwitchParameter>]
 
 Disables logging messages to the script log file.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -43,30 +42,30 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Get-WindowTitle -WindowTitle 'Microsoft Word'
+`PS C:>Get-WindowTitle -WindowTitle 'Microsoft Word'`
 
 Gets details for each window that has the words "Microsoft Word" in the title.
 
-\-------------------------- EXAMPLE 2 --------------------------
+-------------------------- EXAMPLE 2 --------------------------
 
-PS C:\\\>Get-WindowTitle -GetAllWindowTitles
+`PS C:>Get-WindowTitle -GetAllWindowTitles`
 
 Gets details for all windows with a title.
 
-\-------------------------- EXAMPLE 3 --------------------------
+-------------------------- EXAMPLE 3 --------------------------
 
-PS C:\\\>Get-WindowTitle -GetAllWindowTitles | Where-Object { $\_.ParentProcess -eq 'WINWORD' }
+`PS C:>Get-WindowTitle -GetAllWindowTitles | Where-Object { $_.ParentProcess -eq 'WINWORD' }`
 
 Get details for all windows belonging to Microsoft Word process with name "WINWORD".
 
 ## REMARKS
 
-To see the examples, type: "get-help Get-WindowTitle -examples".
+To see the examples, type: `Get-Help Get-WindowTitle -Examples`.
 
-For more information, type: "get-help Get-WindowTitle -detailed".
+For more information, type: `Get-Help Get-WindowTitle -Detailed`.
 
-For technical information, type: "get-help Get-WindowTitle -full".
+For technical information, type: `Get-Help Get-WindowTitle -Full`.
 
-For online help, type: "get-help Get-WindowTitle -online"
+For online help, type: `Get-Help Get-WindowTitle -Online`

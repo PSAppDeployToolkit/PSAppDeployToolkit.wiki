@@ -1,13 +1,12 @@
-<!-- order:45 -->
 # New-Folder
 
 ## SYNOPSIS
 
 Create a new folder.
 
-## SYNAX
+## SYNTAX
 
-New-Folder \[-Path\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
+ `New-Folder [-Path] <String> [[-ContinueOnError] <Boolean>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -15,15 +14,15 @@ Create a new folder if it does not exist.
 
 ## PARAMETERS
 
-\-Path \<String\>
+`-Path <String>`
 
 Path to the new folder to create.
 
-\-ContinueOnError \<Boolean\>
+`-ContinueOnError <Boolean>`
 
 Continue if an error is encountered. Default is: $true.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -33,16 +32,16 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>New-Folder -Path "$envWinDir\\System32"
+`PS C:>New-Folder -Path "$envWinDir\System32"`
 
 ## REMARKS
 
-To see the examples, type: "get-help New-Folder -examples".
+To see the examples, type: `Get-Help New-Folder -Examples`.
 
-For more information, type: "get-help New-Folder -detailed".
+For more information, type: `Get-Help New-Folder -Detailed`.
 
-For technical information, type: "get-help New-Folder -full".
+For technical information, type: `Get-Help New-Folder -Full`.
 
-For online help, type: "get-help New-Folder -online"
+For online help, type: `Get-Help New-Folder -Online`

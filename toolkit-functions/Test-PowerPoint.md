@@ -1,13 +1,12 @@
-<!-- order:70 -->
 # Test-PowerPoint
 
 ## SYNOPSIS
 
 Tests whether PowerPoint is running in either fullscreen slideshow mode or presentation mode.
 
-## SYNAX
+## SYNTAX
 
-Test-PowerPoint \[\<CommonParameters\>\]
+ `Test-PowerPoint [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -15,7 +14,7 @@ Tests whether someone is presenting using PowerPoint in either fullscreen slides
 
 ## PARAMETERS
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -25,16 +24,16 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Test-PowerPoint
+`PS C:>Test-PowerPoint`
 
 ## REMARKS
 
-To see the examples, type: "get-help Test-PowerPoint -examples".
+To see the examples, type: `Get-Help Test-PowerPoint -Examples`.
 
-For more information, type: "get-help Test-PowerPoint -detailed".
+For more information, type: `Get-Help Test-PowerPoint -Detailed`.
 
-For technical information, type: "get-help Test-PowerPoint -full".
+For technical information, type: `Get-Help Test-PowerPoint -Full`.
 
-For online help, type: "get-help Test-PowerPoint -online"
+For online help, type: `Get-Help Test-PowerPoint -Online`

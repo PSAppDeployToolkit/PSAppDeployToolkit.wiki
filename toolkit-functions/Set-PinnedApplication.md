@@ -1,13 +1,12 @@
-<!-- order:56 -->
 # Set-PinnedApplication
 
 ## SYNOPSIS
 
 Pins or unpins a shortcut to the start menu or task bar.
 
-## SYNAX
+## SYNTAX
 
-Set-PinnedApplication \[-Action\] \<String\> \[-FilePath\] \<String\> \[\<CommonParameters\>\]
+ `Set-PinnedApplication [-Action] <String> [-FilePath] <String> [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -17,15 +16,15 @@ This should typically be run in the user context, as pinned items are stored in 
 
 ## PARAMETERS
 
-\-Action \<String\>
+`-Action <String>`
 
 Action to be performed. Options: 'PintoStartMenu','UnpinfromStartMenu','PintoTaskbar','UnpinfromTaskbar'.
 
-\-FilePath \<String\>
+`-FilePath <String>`
 
 Path to the shortcut file to be pinned or unpinned.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -35,20 +34,20 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Set-PinnedApplication -Action 'PintoStartMenu' -FilePath "$envProgramFilesX86\\IBM\\Lotus\\Notes\\notes.exe"
+`PS C:>Set-PinnedApplication -Action 'PintoStartMenu' -FilePath "$envProgramFilesX86\IBM\Lotus\Notes\notes.exe"`
 
-\-------------------------- EXAMPLE 2 --------------------------
+-------------------------- EXAMPLE 2 --------------------------
 
-PS C:\\\>Set-PinnedApplication -Action 'UnpinfromTaskbar' -FilePath "$envProgramFilesX86\\IBM\\Lotus\\Notes\\notes.exe"
+`PS C:>Set-PinnedApplication -Action 'UnpinfromTaskbar' -FilePath "$envProgramFilesX86\IBM\Lotus\Notes\notes.exe"`
 
 ## REMARKS
 
-To see the examples, type: "get-help Set-PinnedApplication -examples".
+To see the examples, type: `Get-Help Set-PinnedApplication -Examples`.
 
-For more information, type: "get-help Set-PinnedApplication -detailed".
+For more information, type: `Get-Help Set-PinnedApplication -Detailed`.
 
-For technical information, type: "get-help Set-PinnedApplication -full".
+For technical information, type: `Get-Help Set-PinnedApplication -Full`.
 
-For online help, type: "get-help Set-PinnedApplication -online"
+For online help, type: `Get-Help Set-PinnedApplication -Online`

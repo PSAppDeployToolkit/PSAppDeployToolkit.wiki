@@ -1,13 +1,12 @@
-<!-- order:74 -->
 # Update-GroupPolicy
 
 ## SYNOPSIS
 
 Performs a gpupdate command to refresh Group Policies on the local machine.
 
-## SYNAX
+## SYNTAX
 
-Update-GroupPolicy \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
+ `Update-GroupPolicy [[-ContinueOnError] <Boolean>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -15,11 +14,11 @@ Performs a gpupdate command to refresh Group Policies on the local machine.
 
 ## PARAMETERS
 
-\-ContinueOnError \<Boolean\>
+`-ContinueOnError <Boolean>`
 
 Continue if an error is encountered. Default is: $true.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -29,16 +28,16 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Update-GroupPolicy
+`PS C:>Update-GroupPolicy`
 
 ## REMARKS
 
-To see the examples, type: "get-help Update-GroupPolicy -examples".
+To see the examples, type: `Get-Help Update-GroupPolicy -Examples`.
 
-For more information, type: "get-help Update-GroupPolicy -detailed".
+For more information, type: `Get-Help Update-GroupPolicy -Detailed`.
 
-For technical information, type: "get-help Update-GroupPolicy -full".
+For technical information, type: `Get-Help Update-GroupPolicy -Full`.
 
-For online help, type: "get-help Update-GroupPolicy -online"
+For online help, type: `Get-Help Update-GroupPolicy -Online`

@@ -1,13 +1,12 @@
-<!-- order:32 -->
 # Get-LoggedOnUser
 
 ## SYNOPSIS
 
 Get session details for all local and RDP logged on users.
 
-## SYNAX
+## SYNTAX
 
-Get-LoggedOnUser \[\<CommonParameters\>\]
+ `Get-LoggedOnUser [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -19,7 +18,7 @@ IsRdpSession, IsLocalAdmin, LogonTime, IdleTime, DisconnectTime, ClientName, Cli
 
 ## PARAMETERS
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -29,16 +28,16 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Get-LoggedOnUser
+`PS C:>Get-LoggedOnUser`
 
 ## REMARKS
 
-To see the examples, type: "get-help Get-LoggedOnUser -examples".
+To see the examples, type: `Get-Help Get-LoggedOnUser -Examples`.
 
-For more information, type: "get-help Get-LoggedOnUser -detailed".
+For more information, type: `Get-Help Get-LoggedOnUser -Detailed`.
 
-For technical information, type: "get-help Get-LoggedOnUser -full".
+For technical information, type: `Get-Help Get-LoggedOnUser -Full`.
 
-For online help, type: "get-help Get-LoggedOnUser -online"
+For online help, type: `Get-Help Get-LoggedOnUser -Online`

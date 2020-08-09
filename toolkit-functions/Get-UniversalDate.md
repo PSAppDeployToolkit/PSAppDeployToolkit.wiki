@@ -1,13 +1,12 @@
-<!-- order:37 -->
 # Get-UniversalDate
 
 ## SYNOPSIS
 
 Returns the date/time for the local culture in a universal sortable date time pattern.
 
-## SYNAX
+## SYNTAX
 
-Get-UniversalDate \[\[-DateTime\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
+ `Get-UniversalDate [[-DateTime] <String>] [[-ContinueOnError] <Boolean>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -15,15 +14,15 @@ Converts the current datetime or a datetime string for the current culture into 
 
 ## PARAMETERS
 
-\-DateTime \<String\>
+`-DateTime <String>`
 
 Specify the DateTime in the current culture.
 
-\-ContinueOnError \<Boolean\>
+`-ContinueOnError <Boolean>`
 
 Continue if an error is encountered. Default: $false.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -33,24 +32,24 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Get-UniversalDate
+`PS C:>Get-UniversalDate`
 
 Returns the current date in a universal sortable date time pattern.
 
-\-------------------------- EXAMPLE 2 --------------------------
+-------------------------- EXAMPLE 2 --------------------------
 
-PS C:\\\>Get-UniversalDate -DateTime '25/08/2013'
+`PS C:>Get-UniversalDate -DateTime '25/08/2013'`
 
 Returns the date for the current culture in a universal sortable date time pattern.
 
 ## REMARKS
 
-To see the examples, type: "get-help Get-UniversalDate -examples".
+To see the examples, type: `Get-Help Get-UniversalDate -Examples`.
 
-For more information, type: "get-help Get-UniversalDate -detailed".
+For more information, type: `Get-Help Get-UniversalDate -Detailed`.
 
-For technical information, type: "get-help Get-UniversalDate -full".
+For technical information, type: `Get-Help Get-UniversalDate -Full`.
 
-For online help, type: "get-help Get-UniversalDate -online"
+For online help, type: `Get-Help Get-UniversalDate -Online`

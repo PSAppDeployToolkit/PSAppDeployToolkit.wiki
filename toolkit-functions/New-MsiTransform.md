@@ -1,13 +1,12 @@
-<!-- order:46 -->
 # New-MsiTransform
 
 ## SYNOPSIS
 
 Create a transform file for an MSI database.
 
-## SYNAX
+## SYNTAX
 
-New-MsiTransform \[-MsiPath\] \<String\> \[\[-ApplyTransformPath\] \<String\>\] \[\[-NewTransformPath\] \<String\>\] \[-TransformProperties\] \<Hashtable\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
+ `New-MsiTransform [-MsiPath] <String> [[-ApplyTransformPath] <String>] [[-NewTransformPath] <String>] [-TransformProperties] <Hashtable> [[-ContinueOnError] <Boolean>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -15,35 +14,35 @@ Create a transform file for an MSI database and create/modify properties in the 
 
 ## PARAMETERS
 
-\-MsiPath \<String\>
+`-MsiPath <String>`
 
 Specify the path to an MSI file.
 
-\-ApplyTransformPath \<String\>
+`-ApplyTransformPath <String>`
 
 Specify the path to a transform which should be applied to the MSI database before any new properties are created or modified.
 
-\-NewTransformPath \<String\>
+`-NewTransformPath <String>`
 
 Specify the path where the new transform file with the desired properties will be created. If a transform file of the same name already exists, it will be deleted before a new one is
 
 created.
 
-Default is: a) If -ApplyTransformPath was specified but not -NewTransformPath, then \<ApplyTransformPath\>.new.mst
+Default is: a) If -ApplyTransformPath was specified but not -NewTransformPath, then <ApplyTransformPath>.new.mst
 
-b) If only -MsiPath was specified, then \<MsiPath\>.mst
+b) If only -MsiPath was specified, then <MsiPath>.mst
 
-\-TransformProperties \<Hashtable\>
+\-TransformProperties <Hashtable>
 
 Hashtable which contains calls to Set-MsiProperty for configuring the desired properties which should be included in new transform file.
 
-Example hashtable: \[hashtable\]$TransformProperties = @{ 'ALLUSERS' = '1' }
+Example hashtable: [hashtable]$TransformProperties = @{ 'ALLUSERS' = '1' }
 
-\-ContinueOnError \<Boolean\>
+`-ContinueOnError <Boolean>`
 
 Continue if an error is encountered. Default is: $true.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -53,9 +52,9 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>\[hashtable\]$TransformProperties = {
+`PS C:>[hashtable]$TransformProperties = {`
 
 'ALLUSERS' = '1'
 
@@ -69,14 +68,14 @@ PS C:\\\>\[hashtable\]$TransformProperties = {
 
 }
 
-New-MsiTransform -MsiPath 'C:\\Temp\\PSADTInstall.msi' -TransformProperties $TransformProperties
+New-MsiTransform -MsiPath 'C:\Temp\PSADTInstall.msi' -TransformProperties $TransformProperties
 
 ## REMARKS
 
-To see the examples, type: "get-help New-MsiTransform -examples".
+To see the examples, type: `Get-Help New-MsiTransform -Examples`.
 
-For more information, type: "get-help New-MsiTransform -detailed".
+For more information, type: `Get-Help New-MsiTransform -Detailed`.
 
-For technical information, type: "get-help New-MsiTransform -full".
+For technical information, type: `Get-Help New-MsiTransform -Full`.
 
-For online help, type: "get-help New-MsiTransform -online"
+For online help, type: `Get-Help New-MsiTransform -Online`

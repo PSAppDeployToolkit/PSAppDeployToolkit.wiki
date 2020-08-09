@@ -1,13 +1,12 @@
-<!-- order:41 -->
 # Install-SCCMSoftwareUpdates
 
 ## SYNOPSIS
 
 Scans for outstanding SCCM updates to be installed and installs the pending updates.
 
-## SYNAX
+## SYNTAX
 
-Install-SCCMSoftwareUpdates \[\[-SoftwareUpdatesScanWaitInSeconds\] \<Int32\>\] \[\[-WaitForPendingUpdatesTimeout\] \<TimeSpan\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
+ `Install-SCCMSoftwareUpdates [[-SoftwareUpdatesScanWaitInSeconds] <Int32>] [[-WaitForPendingUpdatesTimeout] <TimeSpan>] [[-ContinueOnError] <Boolean>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -17,19 +16,19 @@ Only compatible with SCCM 2012 Client or higher. This function can take several 
 
 ## PARAMETERS
 
-\-SoftwareUpdatesScanWaitInSeconds \<Int32\>
+\-SoftwareUpdatesScanWaitInSeconds <Int32>
 
 The amount of time to wait in seconds for the software updates scan to complete. Default is: 180 seconds.
 
-\-WaitForPendingUpdatesTimeout \<TimeSpan\>
+\-WaitForPendingUpdatesTimeout <TimeSpan>
 
 The amount of time to wait for missing and pending updates to install before exiting the function. Default is: 45 minutes.
 
-\-ContinueOnError \<Boolean\>
+`-ContinueOnError <Boolean>`
 
 Continue if an error is encountered. Default is: $true.
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -39,16 +38,16 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Install-SCCMSoftwareUpdates
+`PS C:>Install-SCCMSoftwareUpdates`
 
 ## REMARKS
 
-To see the examples, type: "get-help Install-SCCMSoftwareUpdates -examples".
+To see the examples, type: `Get-Help Install-SCCMSoftwareUpdates -Examples`.
 
-For more information, type: "get-help Install-SCCMSoftwareUpdates -detailed".
+For more information, type: `Get-Help Install-SCCMSoftwareUpdates -Detailed`.
 
-For technical information, type: "get-help Install-SCCMSoftwareUpdates -full".
+For technical information, type: `Get-Help Install-SCCMSoftwareUpdates -Full`.
 
-For online help, type: "get-help Install-SCCMSoftwareUpdates -online"
+For online help, type: `Get-Help Install-SCCMSoftwareUpdates -Online`

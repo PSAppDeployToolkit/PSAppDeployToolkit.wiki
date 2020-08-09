@@ -1,21 +1,20 @@
-<!-- order:69 -->
 # Test-NetworkConnection
 
 ## SYNOPSIS
 
 Tests for an active local network connection, excluding wireless and virtual network adapters.
 
-## SYNAX
+## SYNTAX
 
-Test-NetworkConnection \[\<CommonParameters\>\]
+ `Test-NetworkConnection [<CommonParameters>]`
 
 ## DESCRIPTION
 
-Tests for an active local network connection, excluding wireless and virtual network adapters, by querying the Win32\_NetworkAdapter WMI class.
+Tests for an active local network connection, excluding wireless and virtual network adapters, by querying the Win32_NetworkAdapter WMI class.
 
 ## PARAMETERS
 
-\<CommonParameters\>
+<CommonParameters>
 
 This cmdlet supports the common parameters: Verbose, Debug,
 
@@ -25,16 +24,16 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
-\-------------------------- EXAMPLE 1 --------------------------
+-------------------------- EXAMPLE 1 --------------------------
 
-PS C:\\\>Test-NetworkConnection
+`PS C:>Test-NetworkConnection`
 
 ## REMARKS
 
-To see the examples, type: "get-help Test-NetworkConnection -examples".
+To see the examples, type: `Get-Help Test-NetworkConnection -Examples`.
 
-For more information, type: "get-help Test-NetworkConnection -detailed".
+For more information, type: `Get-Help Test-NetworkConnection -Detailed`.
 
-For technical information, type: "get-help Test-NetworkConnection -full".
+For technical information, type: `Get-Help Test-NetworkConnection -Full`.
 
-For online help, type: "get-help Test-NetworkConnection -online"
+For online help, type: `Get-Help Test-NetworkConnection -Online`
