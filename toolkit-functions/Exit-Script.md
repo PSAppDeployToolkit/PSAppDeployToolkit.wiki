@@ -1,7 +1,7 @@
 <!-- order:26 -->
-### Exit-Script
+# Exit-Script
 
-SYNOPSIS
+## SYNOPSIS
 
 Exit the script, perform cleanup actions, and pass an exit code to the parent process.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Exit-Script \[\[-ExitCode\] \<Int32\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Always use when exiting the script to ensure cleanup actions are performed.
 
-PARAMETERS
+## PARAMETERS
 
 \-ExitCode \<Int32\>
 
@@ -27,7 +27,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

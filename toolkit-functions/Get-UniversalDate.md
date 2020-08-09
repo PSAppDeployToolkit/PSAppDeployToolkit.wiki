@@ -1,7 +1,7 @@
 <!-- order:37 -->
-### Get-UniversalDate
+# Get-UniversalDate
 
-SYNOPSIS
+## SYNOPSIS
 
 Returns the date/time for the local culture in a universal sortable date time pattern.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Get-UniversalDate \[\[-DateTime\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Converts the current datetime or a datetime string for the current culture into a universal sortable date time pattern, e.g. 2013-08-22 11:51:52Z
 
-PARAMETERS
+## PARAMETERS
 
 \-DateTime \<String\>
 
@@ -31,7 +31,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

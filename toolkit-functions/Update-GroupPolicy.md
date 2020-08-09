@@ -1,7 +1,7 @@
 <!-- order:74 -->
-### Update-GroupPolicy
+# Update-GroupPolicy
 
-SYNOPSIS
+## SYNOPSIS
 
 Performs a gpupdate command to refresh Group Policies on the local machine.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Update-GroupPolicy \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Performs a gpupdate command to refresh Group Policies on the local machine.
 
-PARAMETERS
+## PARAMETERS
 
 \-ContinueOnError \<Boolean\>
 
@@ -27,7 +27,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

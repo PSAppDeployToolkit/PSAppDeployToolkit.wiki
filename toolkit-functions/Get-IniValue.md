@@ -1,7 +1,7 @@
 <!-- order:30 -->
-### Get-IniValue
+# Get-IniValue
 
-SYNOPSIS
+## SYNOPSIS
 
 Parses an INI file and returns the value of the specified section and key.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Get-IniValue \[-FilePath\] \<String\> \[-Section\] \<String\> \[-Key\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Parses an INI file and returns the value of the specified section and key.
 
-PARAMETERS
+## PARAMETERS
 
 \-FilePath \<String\>
 
@@ -39,7 +39,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

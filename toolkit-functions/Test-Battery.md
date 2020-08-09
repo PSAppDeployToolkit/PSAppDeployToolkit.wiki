@@ -1,7 +1,7 @@
 <!-- order:67 -->
-### Test-Battery
+# Test-Battery
 
-SYNOPSIS
+## SYNOPSIS
 
 Tests whether the local machine is running on AC power or not.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Test-Battery \[-PassThru\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Tests whether the local machine is running on AC power and returns true/false. For detailed information, use -PassThru option.
 
-PARAMETERS
+## PARAMETERS
 
 \-PassThru \[\<SwitchParameter\>\]
 
@@ -29,7 +29,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

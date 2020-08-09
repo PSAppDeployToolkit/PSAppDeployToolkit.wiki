@@ -1,7 +1,7 @@
 <!-- order:40 -->
-### Install-MSUpdates
+# Install-MSUpdates
 
-SYNOPSIS
+## SYNOPSIS
 
 Install all Microsoft Updates in a given directory.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Install-MSUpdates \[-Directory\] \<String\> \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Install all Microsoft Updates of type ".exe", ".msu", or ".msp" in a given directory (recursively search directory).
 
-PARAMETERS
+## PARAMETERS
 
 \-Directory \<String\>
 
@@ -27,7 +27,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

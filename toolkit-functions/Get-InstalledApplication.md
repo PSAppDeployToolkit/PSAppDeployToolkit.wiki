@@ -1,7 +1,7 @@
 <!-- order:31 -->
-### Get-InstalledApplication
+# Get-InstalledApplication
 
-SYNOPSIS
+## SYNOPSIS
 
 Retrieves information about installed applications.
 
@@ -9,13 +9,13 @@ SYNTAX
 
 Get-InstalledApplication \[\[-Name\] \<String\[\]\>\] \[-Exact\] \[-WildCard\] \[-RegEx\] \[\[-ProductCode\] \<String\>\] \[-IncludeUpdatesAndHotfixes\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Retrieves information about installed applications by querying the registry. You can specify an application name, a product code, or both.
 
 Returns information about application publisher, name & version, product code, uninstall string, install source, location, date, and application architecture.
 
-PARAMETERS
+## PARAMETERS
 
 \-Name \<String\[\]\>
 
@@ -49,7 +49,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

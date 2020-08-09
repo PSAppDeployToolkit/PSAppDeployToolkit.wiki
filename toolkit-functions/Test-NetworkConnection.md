@@ -1,7 +1,7 @@
 <!-- order:69 -->
-### Test-NetworkConnection
+# Test-NetworkConnection
 
-SYNOPSIS
+## SYNOPSIS
 
 Tests for an active local network connection, excluding wireless and virtual network adapters.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Test-NetworkConnection \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Tests for an active local network connection, excluding wireless and virtual network adapters, by querying the Win32\_NetworkAdapter WMI class.
 
-PARAMETERS
+## PARAMETERS
 
 \<CommonParameters\>
 
@@ -23,7 +23,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

@@ -1,7 +1,7 @@
 <!-- order:29 -->
-###  Get-HardwarePlatform
+#  Get-HardwarePlatform
 
-SYNOPSIS
+## SYNOPSIS
 
 Retrieves information about the hardware platform (physical or virtual)
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Get-HardwarePlatform \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Retrieves information about the hardware platform (physical or virtual)
 
-PARAMETERS
+## PARAMETERS
 
 \-ContinueOnError \<Boolean\>
 
@@ -27,7 +27,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

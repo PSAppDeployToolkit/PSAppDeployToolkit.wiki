@@ -1,7 +1,7 @@
 <!-- order:35 -->
-### Get-ScheduledTask
+# Get-ScheduledTask
 
-SYNOPSIS
+## SYNOPSIS
 
 Retrieve all details for scheduled tasks on the local computer.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Get-ScheduledTask \[\[-TaskName\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Retrieve all details for scheduled tasks on the local computer using schtasks.exe. All property names have spaces and colons removed.
 
-PARAMETERS
+## PARAMETERS
 
 \-TaskName \<String\>
 
@@ -31,7 +31,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

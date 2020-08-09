@@ -1,7 +1,7 @@
 <!-- order:32 -->
-### Get-LoggedOnUser
+# Get-LoggedOnUser
 
-SYNOPSIS
+## SYNOPSIS
 
 Get session details for all local and RDP logged on users.
 
@@ -9,7 +9,7 @@ SYNTAX
 
 Get-LoggedOnUser \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Get session details for all local and RDP logged on users using Win32 APIs. Get the following session details:
 
@@ -17,7 +17,7 @@ NTAccount, SID, UserName, DomainName, SessionId, SessionName, ConnectState, IsCu
 
 IsRdpSession, IsLocalAdmin, LogonTime, IdleTime, DisconnectTime, ClientName, ClientProtocolType, ClientDirectory, ClientBuildNumber
 
-PARAMETERS
+## PARAMETERS
 
 \<CommonParameters\>
 
@@ -27,7 +27,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

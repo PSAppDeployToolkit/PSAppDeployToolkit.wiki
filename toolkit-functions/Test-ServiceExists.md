@@ -1,7 +1,7 @@
 <!-- order:72 -->
-### Test-ServiceExists
+# Test-ServiceExists
 
-SYNOPSIS
+## SYNOPSIS
 
 Check to see if a service exists.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Test-ServiceExists \[-Name\] \<String\> \[\[-ComputerName\] \<String\>\] \[-PassThru\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Check to see if a service exists (using WMI method because Get-Service will generate ErrorRecord if service doesn't exist).
 
-PARAMETERS
+## PARAMETERS
 
 \-Name \<String\>
 
@@ -41,7 +41,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

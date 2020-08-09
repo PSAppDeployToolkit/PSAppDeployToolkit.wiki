@@ -1,7 +1,7 @@
 <!-- order:56 -->
-### Set-PinnedApplication
+# Set-PinnedApplication
 
-SYNOPSIS
+## SYNOPSIS
 
 Pins or unpins a shortcut to the start menu or task bar.
 
@@ -9,13 +9,13 @@ SYNTAX
 
 Set-PinnedApplication \[-Action\] \<String\> \[-FilePath\] \<String\> \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Pins or unpins a shortcut to the start menu or task bar.
 
 This should typically be run in the user context, as pinned items are stored in the user profile.
 
-PARAMETERS
+## PARAMETERS
 
 \-Action \<String\>
 
@@ -33,7 +33,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

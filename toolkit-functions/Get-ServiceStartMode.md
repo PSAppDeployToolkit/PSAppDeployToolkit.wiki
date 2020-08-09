@@ -1,7 +1,7 @@
 <!-- order:36 -->
-### Get-ServiceStartMode
+# Get-ServiceStartMode
 
-SYNOPSIS
+## SYNOPSIS
 
 Get the service startup mode.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Get-ServiceStartMode \[-Name\] \<String\> \[\[-ComputerName\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Get the service startup mode.
 
-PARAMETERS
+## PARAMETERS
 
 \-Name \<String\>
 
@@ -35,7 +35,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

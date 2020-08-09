@@ -1,7 +1,7 @@
 <!-- order:50 -->
-### Remove-MSIApplications
+# Remove-MSIApplications
 
-SYNOPSIS
+## SYNOPSIS
 
 Removes all MSI applications matching the specified application name.
 
@@ -11,7 +11,7 @@ Remove-MSIApplications \[-Name\] \<String\> \[-Exact\] \[-WildCard\] \[\[-Parame
 
 \[-IncludeUpdatesAndHotfixes\] \[\[-LoggingOptions\] \<String\>\] \[\[-private:LogName\] \<String\>\] \[-PassThru\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Removes all MSI applications matching the specified application name.
 
@@ -19,7 +19,7 @@ Enumerates the registry for installed applications matching the specified applic
 
 "msiexec".
 
-PARAMETERS
+## PARAMETERS
 
 \-Name \<String\>
 
@@ -81,7 +81,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

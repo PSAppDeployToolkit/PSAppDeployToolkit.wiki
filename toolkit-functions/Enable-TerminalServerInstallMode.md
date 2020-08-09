@@ -1,7 +1,7 @@
 <!-- order:21 -->
-### Enable-TerminalServerInstallMode
+# Enable-TerminalServerInstallMode
 
-SYNOPSIS
+## SYNOPSIS
 
 Changes to user install mode for Remote Desktop Session Host/Citrix servers.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Enable-TerminalServerInstallMode \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Changes to user install mode for Remote Desktop Session Host/Citrix servers.
 
-PARAMETERS
+## PARAMETERS
 
 \-ContinueOnError \<Boolean\>
 
@@ -27,7 +27,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

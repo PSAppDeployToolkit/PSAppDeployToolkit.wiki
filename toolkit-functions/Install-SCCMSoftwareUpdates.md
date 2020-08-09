@@ -1,7 +1,7 @@
 <!-- order:41 -->
-### Install-SCCMSoftwareUpdates
+# Install-SCCMSoftwareUpdates
 
-SYNOPSIS
+## SYNOPSIS
 
 Scans for outstanding SCCM updates to be installed and installs the pending updates.
 
@@ -9,13 +9,13 @@ SYNTAX
 
 Install-SCCMSoftwareUpdates \[\[-SoftwareUpdatesScanWaitInSeconds\] \<Int32\>\] \[\[-WaitForPendingUpdatesTimeout\] \<TimeSpan\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Scans for outstanding SCCM updates to be installed and installs the pending updates.
 
 Only compatible with SCCM 2012 Client or higher. This function can take several minutes to run.
 
-PARAMETERS
+## PARAMETERS
 
 \-SoftwareUpdatesScanWaitInSeconds \<Int32\>
 
@@ -37,7 +37,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

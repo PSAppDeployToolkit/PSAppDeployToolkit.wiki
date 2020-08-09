@@ -1,7 +1,7 @@
 <!-- order:49 -->
-### Remove-Folder
+# Remove-Folder
 
-SYNOPSIS
+## SYNOPSIS
 
 Remove folder and files if they exist.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Remove-Folder \[-Path\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Remove folder and all files recursively in a given path.
 
-PARAMETERS
+## PARAMETERS
 
 \-Path \<String\>
 
@@ -31,7 +31,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

@@ -1,7 +1,7 @@
 <!-- order:76 -->
-### Write-Log
+# Write-Log
 
-SYNOPSIS
+## SYNOPSIS
 
 Write messages to a log file in CMTrace.exe compatible format or Legacy text file format.
 
@@ -11,11 +11,11 @@ Write-Log \[-Message\] \<String\[\]\> \[\[-Severity\] \<Int16\>\] \[\[-Source\] 
 
 \[\[-MaxLogFileSizeMB\] \<Decimal\>\] \[\[-WriteHost\] \<Boolean\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\[-PassThru\]\] \[\[-DebugMessage\]\] \[\[-LogDebugMessage\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Write messages to a log file in CMTrace.exe compatible format or Legacy text file format and optionally display in the console.
 
-PARAMETERS
+## PARAMETERS
 
 \-Message \<String\[\]\>
 
@@ -79,7 +79,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

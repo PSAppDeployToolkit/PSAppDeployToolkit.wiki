@@ -1,7 +1,7 @@
 <!-- order:70 -->
-### Test-PowerPoint
+# Test-PowerPoint
 
-SYNOPSIS
+## SYNOPSIS
 
 Tests whether PowerPoint is running in either fullscreen slideshow mode or presentation mode.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Test-PowerPoint \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Tests whether someone is presenting using PowerPoint in either fullscreen slideshow mode or presentation mode.
 
-PARAMETERS
+## PARAMETERS
 
 \<CommonParameters\>
 
@@ -23,7 +23,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

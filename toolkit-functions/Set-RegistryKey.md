@@ -1,7 +1,7 @@
 <!-- order:57 -->
-### Set-RegistryKey
+# Set-RegistryKey
 
-SYNOPSIS
+## SYNOPSIS
 
 Creates a registry key name, value, and value data; it sets the same if it already exists.
 
@@ -11,11 +11,11 @@ Set-RegistryKey \[-Key\] \<String\> \[\[-Name\] \<String\>\] \[\[-Value\] \<Obje
 
 \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Creates a registry key name, value, and value data; it sets the same if it already exists.
 
-PARAMETERS
+## PARAMETERS
 
 \-Key \<String\>
 
@@ -53,7 +53,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

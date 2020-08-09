@@ -1,7 +1,7 @@
 <!-- order:45 -->
-### New-Folder
+# New-Folder
 
-SYNOPSIS
+## SYNOPSIS
 
 Create a new folder.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 New-Folder \[-Path\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Create a new folder if it does not exist.
 
-PARAMETERS
+## PARAMETERS
 
 \-Path \<String\>
 
@@ -31,7 +31,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

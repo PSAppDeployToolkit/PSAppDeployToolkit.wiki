@@ -1,7 +1,7 @@
 <!-- order:60 -->
-### Show-DialogBox
+# Show-DialogBox
 
-SYNOPSIS
+## SYNOPSIS
 
 Display a custom dialog box with optional title, buttons, icon and timeout.
 
@@ -11,11 +11,11 @@ SYNTAX
 
 Show-DialogBox \[-Text\] \<String\> \[-Title \<String\>\] \[-Buttons \<String\>\] \[-DefaultButton \<String\>\] \[-Icon \<String\>\] \[-Timeout \<String\>\] \[-TopMost \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Display a custom dialog box with optional title, buttons, icon and timeout. The default button is "OK", the default Icon is "None", and the default Timeout is none.
 
-PARAMETERS
+## PARAMETERS
 
 \-Text \<String\>
 
@@ -53,7 +53,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

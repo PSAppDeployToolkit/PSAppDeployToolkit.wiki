@@ -1,7 +1,7 @@
 <!-- order:51 -->
-### Remove-RegistryKey
+# Remove-RegistryKey
 
-SYNOPSIS
+## SYNOPSIS
 
 Deletes the specified registry key or value.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Remove-RegistryKey \[-Key\] \<String\> \[\[-Name\] \<String\>\] \[-Recurse\] \[\[-SID\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Deletes the specified registry key or value.
 
-PARAMETERS
+## PARAMETERS
 
 \-Key \<String\>
 
@@ -45,7 +45,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

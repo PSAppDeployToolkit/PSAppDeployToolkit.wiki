@@ -1,7 +1,7 @@
 <!-- order:75 -->
-### Update-SessionEnvironmentVariables
+# Update-SessionEnvironmentVariables
 
-SYNOPSIS
+## SYNOPSIS
 
 Updates the environment variables for the current PowerShell session with any environment variable changes that may have occurred during script execution.
 
@@ -9,13 +9,13 @@ SYNTAX
 
 Update-SessionEnvironmentVariables \[-LoadLoggedOnUserEnvironmentVariables\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Environment variable changes that take place during script execution are not visible to the current PowerShell session.
 
 Use this function to refresh the current PowerShell session with all environment variable settings.
 
-PARAMETERS
+## PARAMETERS
 
 \-LoadLoggedOnUserEnvironmentVariables \[\<SwitchParameter\>\]
 
@@ -35,7 +35,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

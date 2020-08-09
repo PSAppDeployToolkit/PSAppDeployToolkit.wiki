@@ -1,7 +1,7 @@
 <!-- order:64 -->
-### Show-InstallationWelcome
+# Show-InstallationWelcome
 
-SYNOPSIS
+## SYNOPSIS
 
 Show a welcome dialog prompting the user with information about the installation and actions to be performed before the installation can begin.
 
@@ -19,7 +19,7 @@ Show-InstallationWelcome \[-CloseApps \<String\>\] \[-Silent\] \[-CloseAppsCount
 
 \[-ForceCountdown \<Int32\>\] \[-CustomText\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 The following prompts can be included in the welcome dialog:
 
@@ -41,7 +41,7 @@ The dialog box will timeout after the timeout specified in the XML configuration
 
 code to SCCM. When the dialog times out, the script will exit and return a 1618 code (SCCM fast retry code).
 
-PARAMETERS
+## PARAMETERS
 
 \-CloseApps \<String\>
 
@@ -139,7 +139,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

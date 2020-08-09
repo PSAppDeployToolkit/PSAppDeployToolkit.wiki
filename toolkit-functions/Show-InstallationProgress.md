@@ -1,7 +1,7 @@
 <!-- order:61 -->
-### Show-InstallationProgress
+# Show-InstallationProgress
 
-SYNOPSIS
+## SYNOPSIS
 
 Displays a progress dialog in a separate thread with an updateable custom message.
 
@@ -9,7 +9,7 @@ SYNTAX
 
 Show-InstallationProgress \[\[-StatusMessage\] \<String\>\] \[\[-WindowLocation\] \<String\>\] \[\[-TopMost\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Create a WPF window in a separate thread to display a marquee style progress ellipse with a custom message that can be updated.
 
@@ -19,7 +19,7 @@ The first time this function is called in a script, it will display a balloon ti
 
 configuration).
 
-PARAMETERS
+## PARAMETERS
 
 \-StatusMessage \<String\>
 
@@ -41,7 +41,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

@@ -1,7 +1,7 @@
 <!-- order:22 -->
-### Execute-MSI
+# Execute-MSI
 
-SYNOPSIS
+## SYNOPSIS
 
 Executes msiexec.exe to perform the following actions for MSI & MSP files and MSI product codes: install, uninstall, patch, repair, active setup.
 
@@ -13,7 +13,7 @@ Execute-MSI \[\[-Action\] \<String\>\] \[-Path\] \<String\> \[\[-Transform\] \<S
 
 \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Executes msiexec.exe to perform the following actions for MSI & MSP files and MSI product codes: install, uninstall, patch, repair, active setup.
 
@@ -25,7 +25,7 @@ Automatically generates a log file name and creates a verbose log file for all m
 
 Expects the MSI or MSP file to be located in the "Files" sub directory of the App Deploy Toolkit. Expects transform files to be in the same directory as the MSI file.
 
-PARAMETERS
+## PARAMETERS
 
 \-Action \<String\>
 
@@ -89,7 +89,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

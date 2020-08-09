@@ -1,7 +1,7 @@
 <!-- order:55 -->
-### Set-IniValue
+# Set-IniValue
 
-SYNOPSIS
+## SYNOPSIS
 
 Opens an INI file and sets the value of the specified section and key.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Set-IniValue \[-FilePath\] \<String\> \[-Section\] \<String\> \[-Key\] \<String\> \[-Value\] \<Object\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Opens an INI file and sets the value of the specified section and key.
 
-PARAMETERS
+## PARAMETERS
 
 \-FilePath \<String\>
 
@@ -43,7 +43,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

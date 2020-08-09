@@ -1,7 +1,7 @@
 <!-- order:54 -->
-### Set-ActiveSetup
+# Set-ActiveSetup
 
-SYNOPSIS
+## SYNOPSIS
 
 Creates an Active Setup entry in the registry to execute a file for each user upon login.
 
@@ -13,7 +13,7 @@ Set-ActiveSetup -StubExePath \<String\> \[-Arguments \<String\>\] \[-Description
 
 Set-ActiveSetup \[-Key \<String\>\] -PurgeActiveSetupKey \[-ContinueOnError \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Active Setup allows handling of per-user changes registry/file changes upon login.
 
@@ -33,7 +33,7 @@ This Function:
 
 \- Executes the StubPath file for the current user as long as not in Session 0 (no need to logout/login to trigger Active Setup).
 
-PARAMETERS
+## PARAMETERS
 
 \-StubExePath \<String\>
 
@@ -81,7 +81,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

@@ -1,7 +1,7 @@
 <!-- order:44 -->
-### Invoke-SCCMTask
+# Invoke-SCCMTask
 
-SYNOPSIS
+## SYNOPSIS
 
 Triggers SCCM to invoke the requested schedule task id.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Invoke-SCCMTask \[-ScheduleID\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Triggers SCCM to invoke the requested schedule task id.
 
-PARAMETERS
+## PARAMETERS
 
 \-ScheduleID \<String\>
 
@@ -39,7 +39,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

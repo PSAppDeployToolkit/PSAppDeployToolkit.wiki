@@ -1,7 +1,7 @@
 <!-- order:71 -->
-### Test-RegistryValue
+# Test-RegistryValue
 
-SYNOPSIS
+## SYNOPSIS
 
 Test if a registry value exists.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Test-RegistryValue \[-Key\] \<Object\> \[-Value\] \<Object\> \[\[-SID\] \<String\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Checks a registry key path to see if it has a value with a given name. Can correctly handle cases where a value simply has an empty or null value.
 
-PARAMETERS
+## PARAMETERS
 
 \-Key \<Object\>
 
@@ -37,7 +37,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

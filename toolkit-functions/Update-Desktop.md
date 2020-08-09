@@ -1,7 +1,7 @@
 <!-- order:73 -->
-### Update-Desktop
+# Update-Desktop
 
-SYNOPSIS
+## SYNOPSIS
 
 Refresh the Windows Explorer Shell, which causes the desktop icons and the environment variables to be reloaded.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Update-Desktop \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Refresh the Windows Explorer Shell, which causes the desktop icons and the environment variables to be reloaded.
 
-PARAMETERS
+## PARAMETERS
 
 \-ContinueOnError \<Boolean\>
 
@@ -27,7 +27,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

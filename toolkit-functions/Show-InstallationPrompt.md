@@ -1,7 +1,7 @@
 <!-- order:62 -->
-### Show-InstallationPrompt
+# Show-InstallationPrompt
 
-SYNOPSIS
+## SYNOPSIS
 
 Displays a custom installation prompt with the toolkit branding and optional buttons.
 
@@ -11,11 +11,11 @@ Show-InstallationPrompt \[\[-Title\] \<String\>\] \[\[-Message\] \<String\>\] \[
 
 \[\[-Icon\] \<String\>\] \[-NoWait\] \[-PersistPrompt\] \[\[-MinimizeWindows\] \<Boolean\>\] \[\[-Timeout\] \<Int32\>\] \[\[-ExitOnTimeout\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Any combination of Left, Middle or Right buttons can be displayed. The return value of the button clicked by the user is the button text specified.
 
-PARAMETERS
+## PARAMETERS
 
 \-Title \<String\>
 
@@ -73,7 +73,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

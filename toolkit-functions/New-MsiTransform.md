@@ -1,7 +1,7 @@
 <!-- order:46 -->
-### New-MsiTransform
+# New-MsiTransform
 
-SYNOPSIS
+## SYNOPSIS
 
 Create a transform file for an MSI database.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 New-MsiTransform \[-MsiPath\] \<String\> \[\[-ApplyTransformPath\] \<String\>\] \[\[-NewTransformPath\] \<String\>\] \[-TransformProperties\] \<Hashtable\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Create a transform file for an MSI database and create/modify properties in the Properties table.
 
-PARAMETERS
+## PARAMETERS
 
 \-MsiPath \<String\>
 
@@ -51,7 +51,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

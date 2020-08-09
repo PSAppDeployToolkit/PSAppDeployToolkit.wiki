@@ -1,7 +1,7 @@
 <!-- order:24 -->
-### Execute-Process
+# Execute-Process
 
-SYNOPSIS
+## SYNOPSIS
 
 Execute a process with optional arguments, working directory, window style.
 
@@ -11,13 +11,13 @@ Execute-Process \[-Path\] \<String\> \[\[-Parameters\] \<String\[\]\>\] \[-Secur
 
 \[-NoWait\] \[-PassThru\] \[-WaitForMsiExec\] \[\[-MsiExecWaitTime\] \<TimeSpan\>\] \[\[-IgnoreExitCodes\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Executes a process, e.g. a file included in the Files directory of the App Deploy Toolkit, or a file on the local machine.
 
 Provides various options for handling the return codes (see Parameters).
 
-PARAMETERS
+## PARAMETERS
 
 \-Path \<String\>
 
@@ -81,7 +81,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

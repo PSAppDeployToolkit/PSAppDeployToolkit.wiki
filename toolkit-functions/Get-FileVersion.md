@@ -1,7 +1,7 @@
 <!-- order:27 -->
-### Get-FileVersion
+# Get-FileVersion
 
-SYNOPSIS
+## SYNOPSIS
 
 Gets the version of the specified file
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Get-FileVersion \[-File\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Gets the version of the specified file
 
-PARAMETERS
+## PARAMETERS
 
 \-File \<String\>
 
@@ -31,7 +31,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

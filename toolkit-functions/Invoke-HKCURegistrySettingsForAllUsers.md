@@ -1,7 +1,7 @@
 <!-- order:42 -->
-### Invoke-HKCURegistrySettingsForAllUsers
+# Invoke-HKCURegistrySettingsForAllUsers
 
-SYNOPSIS
+## SYNOPSIS
 
 Set current user registry settings for all current users and any new users in the future.
 
@@ -9,7 +9,7 @@ SYNTAX
 
 Invoke-HKCURegistrySettingsForAllUsers \[-RegistrySettings\] \<ScriptBlock\> \[\[-UserProfiles\] \<PSObject\[\]\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Set HKCU registry settings for all current and future users by loading their NTUSER.dat registry hive file, and making the modifications.
 
@@ -21,7 +21,7 @@ This function can be used as an alternative to using ActiveSetup for registry se
 
 The advantage of using this function over ActiveSetup is that a user does not have to log off and log back on before the changes take effect.
 
-PARAMETERS
+## PARAMETERS
 
 \-RegistrySettings \<ScriptBlock\>
 
@@ -39,7 +39,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

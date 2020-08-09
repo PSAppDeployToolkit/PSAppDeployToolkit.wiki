@@ -1,7 +1,7 @@
 <!-- order:23 -->
-### Execute-MSP
+# Execute-MSP
 
-SYNOPSIS
+## SYNOPSIS
 
 Reads SummaryInfo targeted product codes in MSP file and determines if the MSP file applies to any installed products
 
@@ -11,9 +11,9 @@ SYNTAX
 
 Execute-MSP \[-Path\] \<String\> \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
-PARAMETERS
+## PARAMETERS
 
 \-Path \<String\>
 
@@ -25,7 +25,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

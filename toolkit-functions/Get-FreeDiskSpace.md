@@ -1,7 +1,7 @@
 <!-- order:28 -->
-### Get-FreeDiskSpace
+# Get-FreeDiskSpace
 
-SYNOPSIS
+## SYNOPSIS
 
 Retrieves the free disk space in MB on a particular drive (defaults to system drive)
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Get-FreeDiskSpace \[\[-Drive\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Retrieves the free disk space in MB on a particular drive (defaults to system drive)
 
-PARAMETERS
+## PARAMETERS
 
 \-Drive \<String\>
 
@@ -31,7 +31,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

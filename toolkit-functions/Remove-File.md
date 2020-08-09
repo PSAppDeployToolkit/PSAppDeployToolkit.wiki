@@ -1,7 +1,7 @@
 <!-- order:48 -->
-### Remove-File
+# Remove-File
 
-SYNOPSIS
+## SYNOPSIS
 
 Removes one or more items from a given path on the filesystem.
 
@@ -11,11 +11,11 @@ Remove-File -Path \<String\[\]\> \[-Recurse\] \[-ContinueOnError \<Boolean\>\] \
 
 Remove-File -LiteralPath \<String\[\]\> \[-Recurse\] \[-ContinueOnError \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Removes one or more items from a given path on the filesystem.
 
-PARAMETERS
+## PARAMETERS
 
 \-Path \<String\[\]\>
 
@@ -41,7 +41,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

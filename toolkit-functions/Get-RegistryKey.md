@@ -1,7 +1,7 @@
 <!-- order:34 -->
-### Get-RegistryKey
+# Get-RegistryKey
 
-SYNOPSIS
+## SYNOPSIS
 
 Retrieves value names and value data for a specified registry key or optionally, a specific value.
 
@@ -9,13 +9,13 @@ SYNTAX
 
 Get-RegistryKey \[-Key\] \<String\> \[\[-Value\] \<String\>\] \[\[-SID\] \<String\>\] \[-ReturnEmptyKeyIfExists\] \[-DoNotExpandEnvironmentNames\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Retrieves value names and value data for a specified registry key or optionally, a specific value.
 
 If the registry key does not exist or contain any values, the function will return $null by default. To test for existence of a registry key path, use built-in Test-Path cmdlet.
 
-PARAMETERS
+## PARAMETERS
 
 \-Key \<String\>
 
@@ -51,7 +51,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

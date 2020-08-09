@@ -1,7 +1,7 @@
 <!-- order:58 -->
-### Set-ServiceStartMode
+# Set-ServiceStartMode
 
-SYNOPSIS
+## SYNOPSIS
 
 Set the service startup mode.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Set-ServiceStartMode \[-Name\] \<String\> \[\[-ComputerName\] \<String\>\] \[-StartMode\] \<String\> \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Set the service startup mode.
 
-PARAMETERS
+## PARAMETERS
 
 \-Name \<String\>
 
@@ -39,7 +39,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

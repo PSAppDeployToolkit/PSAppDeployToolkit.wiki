@@ -1,7 +1,7 @@
 <!-- order:65 -->
-### Start-ServiceAndDependencies
+# Start-ServiceAndDependencies
 
-SYNOPSIS
+## SYNOPSIS
 
 Start Windows service and its dependencies.
 
@@ -11,11 +11,11 @@ Start-ServiceAndDependencies \[-Name\] \<String\> \[\[-ComputerName\] \<String\>
 
 \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Start Windows service and its dependencies.
 
-PARAMETERS
+## PARAMETERS
 
 \-Name \<String\>
 
@@ -53,7 +53,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

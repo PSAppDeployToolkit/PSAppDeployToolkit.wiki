@@ -1,7 +1,7 @@
 <!-- order:33 -->
-### Get-PendingReboot
+# Get-PendingReboot
 
-SYNOPSIS
+## SYNOPSIS
 
 Get the pending reboot status on a local computer.
 
@@ -9,7 +9,7 @@ SYNTAX
 
 Get-PendingReboot \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Check WMI and the registry to determine if the system has a pending reboot operation from any of the following:
 
@@ -23,7 +23,7 @@ d) App-V Pending Tasks (global based Appv 5.0 SP2)
 
 e) Pending File Rename Operations (XP, Windows 2003 / 2008)
 
-PARAMETERS
+## PARAMETERS
 
 \<CommonParameters\>
 
@@ -33,7 +33,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

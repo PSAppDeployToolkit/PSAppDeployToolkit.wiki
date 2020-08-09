@@ -1,7 +1,7 @@
 <!-- order:63 -->
-### Show-InstallationRestartPrompt
+# Show-InstallationRestartPrompt
 
-SYNOPSIS
+## SYNOPSIS
 
 Displays a restart prompt with a countdown to a forced restart.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Show-InstallationRestartPrompt \[\[-CountdownSeconds\] \<Int32\>\] \[\[-CountdownNoHideSeconds\] \<Int32\>\] \[-NoCountdown\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Displays a restart prompt with a countdown to a forced restart.
 
-PARAMETERS
+## PARAMETERS
 
 \-CountdownSeconds \<Int32\>
 
@@ -37,7 +37,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

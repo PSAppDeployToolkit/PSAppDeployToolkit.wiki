@@ -1,7 +1,7 @@
 <!-- order:18 -->
-### Convert-RegistryPath
+# Convert-RegistryPath
 
-SYNOPSIS
+## SYNOPSIS
 
 Converts the specified registry key path to a format that is compatible with built-in PowerShell cmdlets.
 
@@ -9,13 +9,13 @@ SYNTAX
 
 Convert-RegistryPath \[-Key\] \<String\> \[\[-SID\] \<String\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Converts the specified registry key path to a format that is compatible with built-in PowerShell cmdlets.
 
 Converts registry key hives to their full paths. Example: HKLM is converted to "Registry::HKEY\_LOCAL\_MACHINE".
 
-PARAMETERS
+## PARAMETERS
 
 \-Key \<String\>
 
@@ -35,7 +35,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 Ou\`tBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

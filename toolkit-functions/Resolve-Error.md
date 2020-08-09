@@ -1,7 +1,7 @@
 <!-- order:52 -->
-### Resolve-Error
+# Resolve-Error
 
-SYNOPSIS
+## SYNOPSIS
 
 Enumerate error record details.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Resolve-Error \[\[-ErrorRecord\] \<Array\>\] \[\[-Property\] \<String\[\]\>\] \[\[-GetErrorRecord\]\] \[\[-GetErrorInvocation\]\] \[\[-GetErrorException\]\] \[\[-GetErrorInnerException\]\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Enumerate an error record, or a collection of error record, properties. By default, the details for the last error will be enumerated.
 
-PARAMETERS
+## PARAMETERS
 
 \-ErrorRecord \<Array\>
 
@@ -49,7 +49,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

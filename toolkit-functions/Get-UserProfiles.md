@@ -1,7 +1,7 @@
 <!-- order:38 -->
-### Get-UserProfiles
+# Get-UserProfiles
 
-SYNOPSIS
+## SYNOPSIS
 
 Get the User Profile Path, User Account Sid, and the User Account Name for all users that log onto the machine and also the Default User (which does not log on).
 
@@ -9,13 +9,13 @@ SYNTAX
 
 Get-UserProfiles \[\[-ExcludeNTAccount\] \<String\[\]\>\] \[\[-ExcludeSystemProfiles\] \<Boolean\>\] \[-ExcludeDefaultUser\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Get the User Profile Path, User Account Sid, and the User Account Name for all users that log onto the machine and also the Default User (which does not log on).
 
 Please note that the NTAccount property may be empty for some user profiles but the SID and ProfilePath properties will always be populated.
 
-PARAMETERS
+## PARAMETERS
 
 \-ExcludeNTAccount \<String\[\]\>
 
@@ -37,7 +37,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

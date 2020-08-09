@@ -1,7 +1,7 @@
 <!-- order:39 -->
-### Get-WindowTitle
+# Get-WindowTitle
 
-SYNOPSIS
+## SYNOPSIS
 
 Search for an open window title and return details about the window.
 
@@ -11,7 +11,7 @@ Get-WindowTitle -WindowTitle \<String\> \[-DisableFunctionLogging\] \[\<CommonPa
 
 Get-WindowTitle -GetAllWindowTitles \[-DisableFunctionLogging\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Search for a window title. If window title searched for returns more than one result, then details for each window will be displayed.
 
@@ -19,7 +19,7 @@ Returns the following properties for each window: WindowTitle, WindowHandle, Par
 
 Function does not work in SYSTEM context unless launched with "psexec.exe -s -i" to run it as an interactive process under the SYSTEM account.
 
-PARAMETERS
+## PARAMETERS
 
 \-WindowTitle \<String\>
 
@@ -41,7 +41,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

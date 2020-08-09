@@ -1,7 +1,7 @@
 <!-- order:43 -->
-### Invoke-RegisterOrUnregisterDLL
+# Invoke-RegisterOrUnregisterDLL
 
-SYNOPSIS
+## SYNOPSIS
 
 Register or unregister a DLL file.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Invoke-RegisterOrUnregisterDLL \[-FilePath\] \<String\> \[\[-DLLAction\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Register or unregister a DLL file using regsvr32.exe. Function can be invoked using alias: 'Register-DLL' or 'Unregister-DLL'.
 
-PARAMETERS
+## PARAMETERS
 
 \-FilePath \<String\>
 
@@ -35,7 +35,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

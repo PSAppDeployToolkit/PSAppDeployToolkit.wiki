@@ -1,7 +1,7 @@
 <!-- order:19 -->
-### Copy-File
+# Copy-File
 
-SYNOPSIS
+## SYNOPSIS
 
 Copy a file or group of files to a destination path.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Copy-File \[-Path\] \<String\[\]\> \[-Destination\] \<String\> \[-Recurse\] \[\[-ContinueOnError\] \<Boolean\>\] \[\[-ContinueFileCopyOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Copy a file or group of files to a destination path.
 
-PARAMETERS
+## PARAMETERS
 
 \-Path \<String\[\]\>
 
@@ -43,7 +43,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

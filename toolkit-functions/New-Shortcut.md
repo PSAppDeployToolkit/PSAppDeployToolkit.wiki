@@ -1,7 +1,7 @@
 <!-- order:47 -->
-### New-Shortcut
+# New-Shortcut
 
-SYNOPSIS
+## SYNOPSIS
 
 Creates a new .lnk or .url type shortcut
 
@@ -11,11 +11,11 @@ New-Shortcut \[-Path\] \<String\> \[-TargetPath\] \<String\> \[\[-Arguments\] \<
 
 \[\[-WindowStyle\] \<String\>\] \[-RunAsAdmin\] \[\[-Hotkey\] \<String\>\] \[\[-ContinueOnError\] \<Boolean\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Creates a new shortcut .lnk or .url file, with configurable options
 
-PARAMETERS
+## PARAMETERS
 
 \-Path \<String\>
 
@@ -69,7 +69,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

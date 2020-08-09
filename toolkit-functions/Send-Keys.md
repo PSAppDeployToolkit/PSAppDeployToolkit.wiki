@@ -1,7 +1,7 @@
 <!-- order:53 -->
-### Send-Keys
+# Send-Keys
 
-SYNOPSIS
+## SYNOPSIS
 
 Send a sequence of keys to one or more application windows.
 
@@ -9,13 +9,13 @@ SYNTAX
 
 Send-Keys \[\[-WindowTitle\] \<String\>\] \[\[-GetAllWindowTitles\]\] \[\[-WindowHandle\] \<IntPtr\>\] \[\[-Keys\] \<String\>\] \[\[-WaitSeconds\] \<Int32\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Send a sequence of keys to one or more application window. If window title searched for returns more than one window, then all of them will receive the sent keys.
 
 Function does not work in SYSTEM context unless launched with "psexec.exe -s -i" to run it as an interactive process under the SYSTEM account.
 
-PARAMETERS
+## PARAMETERS
 
 \-WindowTitle \<String\>
 
@@ -45,7 +45,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 

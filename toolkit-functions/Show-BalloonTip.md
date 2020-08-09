@@ -1,7 +1,7 @@
 <!-- order:59 -->
-### Show-BalloonTip
+# Show-BalloonTip
 
-SYNOPSIS
+## SYNOPSIS
 
 Displays a balloon tip notification in the system tray.
 
@@ -9,11 +9,11 @@ SYNTAX
 
 Show-BalloonTip \[-BalloonTipText\] \<String\> \[\[-BalloonTipTitle\] \<String\>\] \[\[-BalloonTipIcon\] {None | Info | Warning | Error}\] \[\[-BalloonTipTime\] \<Int32\>\] \[\<CommonParameters\>\]
 
-DESCRIPTION
+## DESCRIPTION
 
 Displays a balloon tip notification in the system tray.
 
-PARAMETERS
+## PARAMETERS
 
 \-BalloonTipText \<String\>
 
@@ -39,7 +39,7 @@ ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 
 OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
-about\_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 \-------------------------- EXAMPLE 1 --------------------------
 
