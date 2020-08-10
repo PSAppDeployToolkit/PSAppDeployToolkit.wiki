@@ -6,17 +6,9 @@ Show a welcome dialog prompting the user with information about the installation
 
 ## SYNTAX
 
- `Show-InstallationWelcome [-CloseApps <String>] [-Silent] [-CloseAppsCountdown <Int32>] [-ForceCloseAppsCountdown <Int32>] [-PromptToSave] [-PersistPrompt] [-BlockExecution] [-AllowDefer]`
+ `Show-InstallationWelcome [-CloseApps <String>] [-Silent] [-CloseAppsCountdown <Int32>] [-ForceCloseAppsCountdown <Int32>] [-PromptToSave] [-PersistPrompt] [-BlockExecution] [-AllowDefer] [-AllowDeferCloseApps] [-DeferTimes <Int32>] [-DeferDays <Int32>] [-DeferDeadline <String>] [-MinimizeWindows <Boolean>] [-TopMost <Boolean>] [-ForceCountdown <Int32>] [-CustomText] [<CommonParameters>]`
 
-[-AllowDeferCloseApps] [-DeferTimes <Int32>] [-DeferDays <Int32>] [-DeferDeadline <String>] [-MinimizeWindows <Boolean>] [-TopMost <Boolean>] [-ForceCountdown <Int32>] [-CustomText]
-
-[<CommonParameters>]
-
-Show-InstallationWelcome [-CloseApps <String>] [-Silent] [-CloseAppsCountdown <Int32>] [-ForceCloseAppsCountdown <Int32>] [-PromptToSave] [-PersistPrompt] [-BlockExecution] [-AllowDefer]
-
-[-AllowDeferCloseApps] [-DeferTimes <Int32>] [-DeferDays <Int32>] [-DeferDeadline <String>] -CheckDiskSpace [-RequiredDiskSpace <Int32>] [-MinimizeWindows <Boolean>] [-TopMost <Boolean>]
-
-[-ForceCountdown <Int32>] [-CustomText] [<CommonParameters>]
+`Show-InstallationWelcome [-CloseApps <String>] [-Silent] [-CloseAppsCountdown <Int32>] [-ForceCloseAppsCountdown <Int32>] [-PromptToSave] [-PersistPrompt] [-BlockExecution] [-AllowDefer] [-AllowDeferCloseApps] [-DeferTimes <Int32>] [-DeferDays <Int32>] [-DeferDeadline <String>] -CheckDiskSpace [-RequiredDiskSpace <Int32>] [-MinimizeWindows <Boolean>] [-TopMost <Boolean>] [-ForceCountdown <Int32>] [-CustomText] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -32,13 +24,9 @@ d) Prevent users from launching the specified applications while the installatio
 
 Notes:
 
-The process descriptions are retrieved from WMI, with a fall back on the process name if no description is available. Alternatively, you can specify the description yourself with a '=' symbol
+The process descriptions are retrieved from WMI, with a fall back on the process name if no description is available. Alternatively, you can specify the description yourself with a '=' symbol - see examples.
 
-\- see examples.
-
-The dialog box will timeout after the timeout specified in the XML configuration file (default 1 hour and 55 minutes) to prevent SCCM installations from timing out and returning a failure
-
-code to SCCM. When the dialog times out, the script will exit and return a 1618 code (SCCM fast retry code).
+The dialog box will timeout after the timeout specified in the XML configuration file (default 1 hour and 55 minutes) to prevent SCCM installations from timing out and returning a failure code to SCCM. When the dialog times out, the script will exit and return a 1618 code (SCCM fast retry code).
 
 ## PARAMETERS
 
@@ -48,47 +36,47 @@ Name of the process to stop (do not include the .exe). Specify multiple processe
 
 Word,excel=Microsoft Office Excel"
 
-\-Silent [<SwitchParameter>]
+`-Silent [<SwitchParameter>]`
 
 Stop processes without prompting the user.
 
-\-CloseAppsCountdown <Int32>
+`-CloseAppsCountdown <Int32>`
 
 Option to provide a countdown in seconds until the specified applications are automatically closed. This only takes effect if deferral is not allowed or has expired.
 
-\-ForceCloseAppsCountdown <Int32>
+`-ForceCloseAppsCountdown <Int32>`
 
 Option to provide a countdown in seconds until the specified applications are automatically closed regardless of whether deferral is allowed.
 
-\-PromptToSave [<SwitchParameter>]
+`-PromptToSave [<SwitchParameter>]`
 
 Specify whether to prompt to save working documents when the user chooses to close applications by selecting the "Close Programs" button. Option does not work in SYSTEM context unless
 
 toolkit launched with "psexec.exe -s -i" to run it as an interactive process under the SYSTEM account.
 
-\-PersistPrompt [<SwitchParameter>]
+`-PersistPrompt [<SwitchParameter>]`
 
 Specify whether to make the prompt persist in the center of the screen every 10 seconds. The user will have no option but to respond to the prompt. This only takes effect if deferral is
 
 not allowed or has expired.
 
-\-BlockExecution [<SwitchParameter>]
+`-BlockExecution [<SwitchParameter>]`
 
 Option to prevent the user from launching the process/application during the installation.
 
-\-AllowDefer [<SwitchParameter>]
+`-AllowDefer [<SwitchParameter>]`
 
 Enables an optional defer button to allow the user to defer the installation.
 
-\-AllowDeferCloseApps [<SwitchParameter>]
+`-AllowDeferCloseApps [<SwitchParameter>]`
 
 Enables an optional defer button to allow the user to defer the installation only if there are running applications that need to be closed.
 
-\-DeferTimes <Int32>
+`-DeferTimes <Int32>`
 
 Specify the number of times the installation can be deferred.
 
-\-DeferDays <Int32>
+`-DeferDays <Int32>`
 
 Specify the number of days since first run that the installation can be deferred. This is converted to a deadline.
 
@@ -104,13 +92,13 @@ If the script is intended for multiple cultures, specify the date in the univers
 
 The deadline date will be displayed to the user in the format of their culture.
 
-\-CheckDiskSpace [<SwitchParameter>]
+`-CheckDiskSpace [<SwitchParameter>]`
 
 Specify whether to check if there is enough disk space for the installation to proceed.
 
 If this parameter is specified without the RequiredDiskSpace parameter, the required disk space is calculated automatically based on the size of the script source and associated files.
 
-\-RequiredDiskSpace <Int32>
+`-RequiredDiskSpace <Int32>`
 
 Specify required disk space in MB, used in combination with CheckDiskSpace.
 
@@ -122,11 +110,11 @@ Specifies whether to minimize other windows when displaying prompt. Default: `$t
 
 Specifies whether the windows is the topmost window. Default: `$true`.
 
-\-ForceCountdown <Int32>
+`-ForceCountdown <Int32>`
 
 Specify a countdown to display before automatically proceeding with the installation when a deferral is enabled.
 
-\-CustomText [<SwitchParameter>]
+`-CustomText [<SwitchParameter>]`
 
 Specify whether to display a custom message specified in the XML file. Custom message must be populated for each language section in the XML.
 

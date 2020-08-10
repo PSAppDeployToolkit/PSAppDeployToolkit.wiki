@@ -14,11 +14,11 @@ Checks a registry key path to see if it has a value with a given name. Can corre
 
 ## PARAMETERS
 
-\-Key <Object>
+`-Key <Object>`
 
 Path of the registry key.
 
-\-Value <Object>
+`-Value <Object>`
 
 Specify the registry key value to check the existence of.
 

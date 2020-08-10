@@ -20,11 +20,11 @@ Function does not work in SYSTEM context unless launched with "psexec.exe -s -i"
 
 The title of the application window to search for using regex matching.
 
-\-GetAllWindowTitles [<SwitchParameter>]
+`-GetAllWindowTitles [<SwitchParameter>]`
 
 Get titles for all open windows on the system.
 
-\-WindowHandle <IntPtr>
+`-WindowHandle <IntPtr>`
 
 Send keys to a specific window where the Window Handle is already known.
 
@@ -32,7 +32,7 @@ Send keys to a specific window where the Window Handle is already known.
 
 The sequence of keys to send. Info on Key input at: http://msdn.microsoft.com/en-us/library/System.Windows.Forms.SendKeys(v=vs.100).aspx
 
-\-WaitSeconds <Int32>
+`-WaitSeconds <Int32>`
 
 An optional number of seconds to wait after the sending of the keys.
 

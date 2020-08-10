@@ -32,7 +32,7 @@ Default is: a) If -ApplyTransformPath was specified but not -NewTransformPath, t
 
 b) If only -MsiPath was specified, then <MsiPath>.mst
 
-\-TransformProperties <Hashtable>
+`-TransformProperties <Hashtable>`
 
 Hashtable which contains calls to Set-MsiProperty for configuring the desired properties which should be included in new transform file.
 

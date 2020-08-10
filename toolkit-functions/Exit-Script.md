@@ -14,7 +14,7 @@ Always use when exiting the script to ensure cleanup actions are performed.
 
 ## PARAMETERS
 
-\-ExitCode <Int32>
+`-ExitCode <Int32>`
 
 The exit code to be passed from the script to the parent process, e.g. SCCM
 

@@ -16,7 +16,7 @@ Use this function to refresh the current PowerShell session with all environment
 
 ## PARAMETERS
 
-\-LoadLoggedOnUserEnvironmentVariables [<SwitchParameter>]
+`-LoadLoggedOnUserEnvironmentVariables [<SwitchParameter>`
 
 If script is running in SYSTEM context, this option allows loading environment variables from the active console user. If no console user exists but users are logged in, such as on
 

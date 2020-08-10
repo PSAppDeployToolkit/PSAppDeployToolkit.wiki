@@ -30,7 +30,7 @@ Path to the file being executed.
 
 Arguments to be passed to the file being executed.
 
-\-SecureParameters [<SwitchParameter>]
+`-SecureParameters [<SwitchParameter>]`
 
 Hides all parameters passed to the executable from the Toolkit log file.
 
@@ -38,15 +38,15 @@ Hides all parameters passed to the executable from the Toolkit log file.
 
 Specifies the level of user rights that Task Scheduler uses to run the task. The acceptable values for this parameter are:
 
-\- HighestAvailable: Tasks run by using the highest available privileges (Admin privileges for Administrators). Default Value.
+`- HighestAvailable: Tasks run by using the highest available privileges (Admin privileges for Administrators). Default Value.
 
-\- LeastPrivilege: Tasks run by using the least-privileged user account (LUA) privileges.
+`- LeastPrivilege: Tasks run by using the least-privileged user account (LUA) privileges.
 
-\-Wait [<SwitchParameter>]
+`-Wait [<SwitchParameter>]`
 
 Wait for the process, launched by the scheduled task, to complete execution before accepting more input. Default is `$false`.
 
-\-PassThru [<SwitchParameter>]
+`-PassThru[<SwitchParameter>]`
 
 Returns the exit code from this function or the process launched by the scheduled task.
 

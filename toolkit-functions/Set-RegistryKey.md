@@ -6,9 +6,7 @@ Creates a registry key name, value, and value data; it sets the same if it alrea
 
 ## SYNTAX
 
- `Set-RegistryKey [-Key] <String> [[-Name] <String>] [[-Value] <Object>] [[-Type] {Unknown | String | ExpandString | Binary | DWord | MultiString | QWord | None}] [[-SID] <String>]`
-
-[[-ContinueOnError] <Boolean>] [<CommonParameters>]
+ `Set-RegistryKey [-Key] <String> [[-Name] <String>] [[-Value] <Object>] [[-Type] {Unknown | String | ExpandString | Binary | DWord | MultiString | QWord | None}] [[-SID] <String>] [[-ContinueOnError] <Boolean>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -24,11 +22,11 @@ The registry key path.
 
 The value name.
 
-\-Value <Object>
+`-Value <Object>`
 
 The value data.
 
-\-Type
+`-Type`
 
 The type of registry value to create or set. Options: 'Binary','DWord','ExpandString','MultiString','None','QWord','String','Unknown'. Default: String.
 

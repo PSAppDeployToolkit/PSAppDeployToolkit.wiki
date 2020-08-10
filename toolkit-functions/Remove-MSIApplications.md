@@ -24,11 +24,11 @@ Enumerates the registry for installed applications matching the specified applic
 
 The name of the application to uninstall. Performs a contains match on the application display name by default.
 
-\-Exact [<SwitchParameter>]
+`-Exact [<SwitchParameter>]`
 
 Specifies that the named application must be matched using the exact name.
 
-\-WildCard [<SwitchParameter>]
+`-WildCard [<SwitchParameter>]`
 
 Specifies that the named application must be matched using a wildcard search.
 
@@ -40,7 +40,7 @@ Overrides the default parameters specified in the XML configuration file. Uninst
 
 Adds to the default parameters specified in the XML configuration file. Uninstall default is: "REBOOT=ReallySuppress /QN".
 
-\-FilterApplication <Array>
+`-FilterApplication <Array>`
 
 Two-dimensional array that contains one or more (property, value, match-type) sets that should be used to filter the list of results returned by Get-InstalledApplication to only those that
 
@@ -48,13 +48,13 @@ should be uninstalled.
 
 Properties that can be filtered upon: ProductCode, DisplayName, DisplayVersion, UninstallString, InstallSource, InstallLocation, InstallDate, Publisher, Is64BitApplication
 
-\-ExcludeFromUninstall <Array>
+`-ExcludeFromUninstall <Array>`
 
 Two-dimensional array that contains one or more (property, value, match-type) sets that should be excluded from uninstall if found.
 
 Properties that can be excluded: ProductCode, DisplayName, DisplayVersion, UninstallString, InstallSource, InstallLocation, InstallDate, Publisher, Is64BitApplication
 
-\-IncludeUpdatesAndHotfixes [<SwitchParameter>]
+`-IncludeUpdatesAndHotfixes [<SwitchParameter>]`
 
 Include matches against updates and hotfixes in results.
 
@@ -64,7 +64,7 @@ Overrides the default logging options specified in the XML configuration file. D
 
 `-private:LogName <String>`
 
-\-PassThru [<SwitchParameter>]
+`-PassThru[<SwitchParameter>]`
 
 Returns ExitCode, STDOut, and STDErr output from the process.
 

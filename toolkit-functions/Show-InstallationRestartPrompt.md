@@ -14,15 +14,15 @@ Displays a restart prompt with a countdown to a forced restart.
 
 ## PARAMETERS
 
-\-CountdownSeconds <Int32>
+`-CountdownSeconds <Int32>`
 
 Specifies the number of seconds to countdown before the system restart.
 
-\-CountdownNoHideSeconds <Int32>
+`-CountdownNoHideSeconds <Int32>`
 
 Specifies the number of seconds to display the restart prompt without allowing the window to be hidden.
 
-\-NoCountdown [<SwitchParameter>]
+`-NoCountdown [<SwitchParameter>]`
 
 Specifies not to show a countdown, just the Restart Now and Restart Later buttons.
 

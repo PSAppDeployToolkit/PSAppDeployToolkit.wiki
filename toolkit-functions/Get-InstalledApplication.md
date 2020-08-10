@@ -16,19 +16,19 @@ Returns information about application publisher, name & version, product code, u
 
 ## PARAMETERS
 
-\-Name <String>
+`-Name <String>`
 
 The name of the application to retrieve information for. Performs a contains match on the application display name by default.
 
-\-Exact [<SwitchParameter>]
+`-Exact [<SwitchParameter>]`
 
 Specifies that the named application must be matched using the exact name.
 
-\-WildCard [<SwitchParameter>]
+`-WildCard [<SwitchParameter>]`
 
 Specifies that the named application must be matched using a wildcard search.
 
-\-RegEx [<SwitchParameter>]
+`-RegEx [<SwitchParameter>]`
 
 Specifies that the named application must be matched using a regular expression search.
 
@@ -36,7 +36,7 @@ Specifies that the named application must be matched using a regular expression 
 
 The product code of the application to retrieve information for.
 
-\-IncludeUpdatesAndHotfixes [<SwitchParameter>]
+`-IncludeUpdatesAndHotfixes [<SwitchParameter>]`
 
 Include matches against updates and hotfixes in results.
 

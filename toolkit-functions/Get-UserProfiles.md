@@ -16,7 +16,7 @@ Please note that the NTAccount property may be empty for some user profiles but 
 
 ## PARAMETERS
 
-\-ExcludeNTAccount <String>
+`-ExcludeNTAccount <String>`
 
 Specify NT account names in Domain\Username format to exclude from the list of user profiles.
 
@@ -24,7 +24,7 @@ Specify NT account names in Domain\Username format to exclude from the list of u
 
 Exclude system profiles: SYSTEM, LOCAL SERVICE, NETWORK SERVICE. Default is: `$true`.
 
-\-ExcludeDefaultUser [<SwitchParameter>]
+`-ExcludeDefaultUser [<SwitchParameter>]`
 
 Exclude the Default User. Default is: `$false`.
 

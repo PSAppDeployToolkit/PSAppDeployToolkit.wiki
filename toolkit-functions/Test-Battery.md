@@ -14,7 +14,7 @@ Tests whether the local machine is running on AC power and returns true/false. F
 
 ## PARAMETERS
 
-\-PassThru [<SwitchParameter>]
+`-PassThru[<SwitchParameter>]`
 
 Outputs a hashtable containing the following properties:
 

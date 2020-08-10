@@ -22,11 +22,11 @@ Text of the balloon tip.
 
 Title of the balloon tip.
 
-\-BalloonTipIcon
+`-BalloonTipIcon`
 
 Icon to be used. Options: 'Error', 'Info', 'None', 'Warning'. Default is: Info.
 
-\-BalloonTipTime <Int32>
+`-BalloonTipTime <Int32>`
 
 Time in milliseconds to display the balloon tip. Default: 500.
 

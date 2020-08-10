@@ -44,11 +44,11 @@ Show a button in the middle of the prompt with the specified text
 
 Show a system icon in the prompt. Options: Application, Asterisk, Error, Exclamation, Hand, Information, None, Question, Shield, Warning, WinLogo. Default: None.
 
-\-NoWait [<SwitchParameter>]
+`-NoWait [<SwitchParameter>]`
 
 Specifies whether to show the prompt asynchronously (i.e. allow the script to continue without waiting for a response). Default: `$false`.
 
-\-PersistPrompt [<SwitchParameter>]
+`-PersistPrompt [<SwitchParameter>]`
 
 Specify whether to make the prompt persist in the center of the screen every 10 seconds. The user will have no option but to respond to the prompt - resistance is futile\!
 
@@ -56,7 +56,7 @@ Specify whether to make the prompt persist in the center of the screen every 10 
 
 Specifies whether to minimize other windows when displaying prompt. Default: `$false`.
 
-\-Timeout <Int32>
+`-Timeout <Int32>`
 
 Specifies the time period in seconds after which the prompt should timeout. Default: UI timeout value set in the config XML file.
 

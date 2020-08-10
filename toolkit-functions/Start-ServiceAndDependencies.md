@@ -24,19 +24,19 @@ Specify the name of the service.
 
 Specify the name of the computer. Default is: the local computer.
 
-\-SkipServiceExistsTest [<SwitchParameter>]
+`-SkipServiceExistsTest [<SwitchParameter>]`
 
 Choose to skip the test to check whether or not the service exists if it was already done outside of this function.
 
-\-SkipDependentServices [<SwitchParameter>]
+`-SkipDependentServices [<SwitchParameter>]`
 
 Choose to skip checking for and starting dependent services. Default is: `$false`.
 
-\-PendingStatusWait <TimeSpan>
+`-PendingStatusWait <TimeSpan>`
 
 The amount of time to wait for a service to get out of a pending state before continuing. Default is 60 seconds.
 
-\-PassThru [<SwitchParameter>]
+`-PassThru[<SwitchParameter>]`
 
 Return the System.ServiceProcess.ServiceController service object.
 

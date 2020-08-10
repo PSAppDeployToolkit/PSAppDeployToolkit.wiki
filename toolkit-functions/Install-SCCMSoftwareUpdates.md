@@ -16,11 +16,11 @@ Only compatible with SCCM 2012 Client or higher. This function can take several 
 
 ## PARAMETERS
 
-\-SoftwareUpdatesScanWaitInSeconds <Int32>
+`-SoftwareUpdatesScanWaitInSeconds <Int32>`
 
 The amount of time to wait in seconds for the software updates scan to complete. Default is: 180 seconds.
 
-\-WaitForPendingUpdatesTimeout <TimeSpan>
+`-WaitForPendingUpdatesTimeout <TimeSpan>`
 
 The amount of time to wait for missing and pending updates to install before exiting the function. Default is: 45 minutes.
 

@@ -26,7 +26,7 @@ Section within the INI file.
 
 Key within the section of the INI file.
 
-\-Value <Object>
+`-Value <Object>`
 
 Value for the key within the section of the INI file. To remove a value, set this variable to $null.
 

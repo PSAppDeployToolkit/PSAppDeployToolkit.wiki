@@ -48,7 +48,7 @@ Working Directory to be used for the target path
 
 Windows style of the application. Options: Normal, Maximized, Minimized. Default is: Normal.
 
-\-RunAsAdmin [<SwitchParameter>]
+`-RunAsAdmin [<SwitchParameter>]`
 
 Set shortcut to run program as administrator. This option will prompt user to elevate when executing shortcut.
 
@@ -66,9 +66,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 -------------------------- EXAMPLE 1 --------------------------
 
-`PS C:>New-Shortcut -Path "$envProgramData\Microsoft\Windows\Start Menu\My Shortcut.lnk" -TargetPath "$envWinDir\system32\notepad.exe" -IconLocation "$envWinDir\system32\notepad.exe"`
-
-\-Description 'Notepad' -WorkingDirectory "$envHomeDrive\$envHomePath"
+`PS C:>New-Shortcut -Path "$envProgramData\Microsoft\Windows\Start Menu\My Shortcut.lnk" -TargetPath "$envWinDir\system32\notepad.exe" -IconLocation "$envWinDir\system32\notepad.exe" -Description 'Notepad' -WorkingDirectory "$envHomeDrive\$envHomePath"`
 
 ## REMARKS
 

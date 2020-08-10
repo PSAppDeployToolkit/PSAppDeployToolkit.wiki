@@ -46,7 +46,7 @@ Overrides the default parameters specified in the XML configuration file. Instal
 
 Adds to the default parameters specified in the XML configuration file. Install default is: "REBOOT=ReallySuppress /QB\!". Uninstall default is: "REBOOT=ReallySuppress /QN".
 
-\-SecureParameters [<SwitchParameter>]
+`-SecureParameters [<SwitchParameter>]`
 
 Hides all parameters passed to the MSI or MSP file from the toolkit Log file.
 
@@ -64,15 +64,15 @@ Overrides the default logging options specified in the XML configuration file. D
 
 Overrides the working directory. The working directory is set to the location of the MSI file.
 
-\-SkipMSIAlreadyInstalledCheck [<SwitchParameter>]
+`-SkipMSIAlreadyInstalledCheck [<SwitchParameter>]`
 
 Skips the check to determine if the MSI is already installed on the system. Default is: `$false`.
 
-\-IncludeUpdatesAndHotfixes [<SwitchParameter>]
+`-IncludeUpdatesAndHotfixes [<SwitchParameter>]`
 
 Include matches against updates and hotfixes in results.
 
-\-PassThru [<SwitchParameter>]
+`-PassThru[<SwitchParameter>]`
 
 Returns ExitCode, STDOut, and STDErr output from the process.
 

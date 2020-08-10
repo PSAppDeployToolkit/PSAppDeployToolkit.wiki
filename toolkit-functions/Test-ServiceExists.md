@@ -24,7 +24,7 @@ Note: Service name can be found by executing "Get-Service | Format-Table -AutoSi
 
 Specify the name of the computer. Default is: the local computer.
 
-\-PassThru [<SwitchParameter>]
+`-PassThru[<SwitchParameter>]`
 
 Return the WMI service object.
 

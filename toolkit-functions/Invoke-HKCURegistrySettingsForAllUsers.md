@@ -22,11 +22,11 @@ The advantage of using this function over ActiveSetup is that a user does not ha
 
 ## PARAMETERS
 
-\-RegistrySettings <ScriptBlock>
+`-RegistrySettings <ScriptBlock>`
 
 Script block which contains HKCU registry settings which should be modified for all users on the system. Must specify the -SID parameter for all HKCU settings.
 
-\-UserProfiles <PSObject>
+`-UserProfiles <PSObject>`
 
 Specify the user profiles to modify HKCU registry settings for. Default is all user profiles except for system profiles.
 

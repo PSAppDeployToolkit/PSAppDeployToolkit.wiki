@@ -24,11 +24,11 @@ Function does not work in SYSTEM context unless launched with "psexec.exe -s -i"
 
 The title of the application window to search for using regex matching.
 
-\-GetAllWindowTitles [<SwitchParameter>]
+`-GetAllWindowTitles [<SwitchParameter>]`
 
 Get titles for all open windows on the system.
 
-\-DisableFunctionLogging [<SwitchParameter>]
+`-DisableFunctionLogging [<SwitchParameter>]`
 
 Disables logging messages to the script log file.
 

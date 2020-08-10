@@ -30,11 +30,11 @@ The security identifier (SID) for a user. Specifying this parameter will convert
 
 Specify this parameter from the Invoke-HKCURegistrySettingsForAllUsers function to read/edit HKCU registry settings for all users on the system.
 
-\-ReturnEmptyKeyIfExists [<SwitchParameter>]
+`-ReturnEmptyKeyIfExists [<SwitchParameter>]`
 
 Return the registry key if it exists but it has no property/value pairs underneath it. Default is: `$false`.
 
-\-DoNotExpandEnvironmentNames [<SwitchParameter>]
+`-DoNotExpandEnvironmentNames [<SwitchParameter>]`
 
 Return unexpanded REG_EXPAND_SZ values. Default is: `$false`.
 
