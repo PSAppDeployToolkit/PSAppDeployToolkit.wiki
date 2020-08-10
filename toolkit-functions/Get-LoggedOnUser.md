@@ -20,13 +20,7 @@ IsRdpSession, IsLocalAdmin, LogonTime, IdleTime, DisconnectTime, ClientName, Cli
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -34,10 +28,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Get-LoggedOnUser -Examples`.
+To see the examples, type: `Get-Help Get-LoggedOnUser -Examples`
 
-For more information, type: `Get-Help Get-LoggedOnUser -Detailed`.
+For more information, type: `Get-Help Get-LoggedOnUser -Detailed`
 
-For technical information, type: `Get-Help Get-LoggedOnUser -Full`.
+For technical information, type: `Get-Help Get-LoggedOnUser -Full`
 
 For online help, type: `Get-Help Get-LoggedOnUser -Online`

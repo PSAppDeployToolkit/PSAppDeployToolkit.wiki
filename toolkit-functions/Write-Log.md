@@ -6,7 +6,7 @@ Write messages to a log file in CMTrace.exe compatible format or Legacy text fil
 
 ## SYNTAX
 
- `Write-Log [-Message] <String[]> [[-Severity] <Int16>] [[-Source] <String>] [[-ScriptSection] <String>] [[-LogType] <String>] [[-LogFileDirectory] <String>] [[-LogFileName] <String>]`
+ `Write-Log [-Message] <String> [[-Severity] <Int16>] [[-Source] <String>] [[-ScriptSection] <String>] [[-LogType] <String>] [[-LogFileDirectory] <String>] [[-LogFileName] <String>]`
 
 [[-MaxLogFileSizeMB] <Decimal>] [[-WriteHost] <Boolean>] [[-ContinueOnError] <Boolean>] [[-PassThru]] [[-DebugMessage]] [[-LogDebugMessage] <Boolean>] [<CommonParameters>]
 
@@ -16,7 +16,7 @@ Write messages to a log file in CMTrace.exe compatible format or Legacy text fil
 
 ## PARAMETERS
 
-\-Message <String[]>
+\-Message <String>
 
 The message to write to the log file or output to the console.
 
@@ -56,7 +56,7 @@ Write the log message to the console.
 
 `-ContinueOnError <Boolean>`
 
-Suppress writing log message to console on failure to write message to log file. Default is: $true.
+Suppress writing log message to console on failure to write message to log file. Default is: `$true`.
 
 \-PassThru [<SwitchParameter>]
 
@@ -64,21 +64,15 @@ Return the message that was passed to the function
 
 \-DebugMessage [<SwitchParameter>]
 
-Specifies that the message is a debug message. Debug messages only get logged if -LogDebugMessage is set to $true.
+Specifies that the message is a debug message. Debug messages only get logged if -LogDebugMessage is set to `$true`.
 
 `-LogDebugMessage <Boolean>`
 
-Debug messages only get logged if this parameter is set to $true in the config XML file.
+Debug messages only get logged if this parameter is set to `$true` in the config XML file.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -90,10 +84,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Write-Log -Examples`.
+To see the examples, type: `Get-Help Write-Log -Examples`
 
-For more information, type: `Get-Help Write-Log -Detailed`.
+For more information, type: `Get-Help Write-Log -Detailed`
 
-For technical information, type: `Get-Help Write-Log -Full`.
+For technical information, type: `Get-Help Write-Log -Full`
 
 For online help, type: `Get-Help Write-Log -Online`

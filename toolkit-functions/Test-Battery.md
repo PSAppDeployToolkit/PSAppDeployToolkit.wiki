@@ -22,13 +22,7 @@ IsLaptop, IsUsingACPower, ACPowerLineStatus, BatteryChargeStatus, BatteryLifePer
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -42,10 +36,10 @@ Determines if the current system is a laptop or not.
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Test-Battery -Examples`.
+To see the examples, type: `Get-Help Test-Battery -Examples`
 
-For more information, type: `Get-Help Test-Battery -Detailed`.
+For more information, type: `Get-Help Test-Battery -Detailed`
 
-For technical information, type: `Get-Help Test-Battery -Full`.
+For technical information, type: `Get-Help Test-Battery -Full`
 
 For online help, type: `Get-Help Test-Battery -Online`

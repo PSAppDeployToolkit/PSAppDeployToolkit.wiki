@@ -32,13 +32,7 @@ Time in milliseconds to display the balloon tip. Default: 500.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -50,10 +44,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Show-BalloonTip -Examples`.
+To see the examples, type: `Get-Help Show-BalloonTip -Examples`
 
-For more information, type: `Get-Help Show-BalloonTip -Detailed`.
+For more information, type: `Get-Help Show-BalloonTip -Detailed`
 
-For technical information, type: `Get-Help Show-BalloonTip -Full`.
+For technical information, type: `Get-Help Show-BalloonTip -Full`
 
 For online help, type: `Get-Help Show-BalloonTip -Online`

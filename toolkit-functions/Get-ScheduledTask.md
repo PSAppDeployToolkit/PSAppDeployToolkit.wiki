@@ -20,17 +20,11 @@ Specify the name of the scheduled task to retrieve details for. Uses regex match
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default: $true.
+Continue if an error is encountered. Default: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -52,10 +46,10 @@ To display a list of all scheduled task names.
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Get-ScheduledTask -Examples`.
+To see the examples, type: `Get-Help Get-ScheduledTask -Examples`
 
-For more information, type: `Get-Help Get-ScheduledTask -Detailed`.
+For more information, type: `Get-Help Get-ScheduledTask -Detailed`
 
-For technical information, type: `Get-Help Get-ScheduledTask -Full`.
+For technical information, type: `Get-Help Get-ScheduledTask -Full`
 
 For online help, type: `Get-Help Get-ScheduledTask -Online`

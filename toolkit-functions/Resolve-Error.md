@@ -6,7 +6,7 @@ Enumerate error record details.
 
 ## SYNTAX
 
- `Resolve-Error [[-ErrorRecord] <Array>] [[-Property] <String[]>] [[-GetErrorRecord]] [[-GetErrorInvocation]] [[-GetErrorException]] [[-GetErrorInnerException]] [<CommonParameters>]`
+ `Resolve-Error [[-ErrorRecord] <Array>] [[-Property] <String>] [[-GetErrorRecord]] [[-GetErrorInvocation]] [[-GetErrorException]] [[-GetErrorInnerException]] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -18,7 +18,7 @@ Enumerate an error record, or a collection of error record, properties. By defau
 
 The error record to resolve. The default error record is the latest one: $global:Error[0]. This parameter will also accept an array of error records.
 
-\-Property <String[]>
+\-Property <String>
 
 The list of properties to display from the error record. Use "\*" to display all properties.
 
@@ -42,13 +42,7 @@ Get error record inner exception details as represented by $_.Exception.InnerExc
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -64,14 +58,14 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 -------------------------- EXAMPLE 4 --------------------------
 
-`PS C:>Resolve-Error -GetErrorInvocation:$false`
+`PS C:>Resolve-Error -GetErrorInvocation:`$false``
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Resolve-Error -Examples`.
+To see the examples, type: `Get-Help Resolve-Error -Examples`
 
-For more information, type: `Get-Help Resolve-Error -Detailed`.
+For more information, type: `Get-Help Resolve-Error -Detailed`
 
-For technical information, type: `Get-Help Resolve-Error -Full`.
+For technical information, type: `Get-Help Resolve-Error -Full`
 
 For online help, type: `Get-Help Resolve-Error -Online`

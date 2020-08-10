@@ -16,13 +16,7 @@ Tests for an active local network connection, excluding wireless and virtual net
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -30,10 +24,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Test-NetworkConnection -Examples`.
+To see the examples, type: `Get-Help Test-NetworkConnection -Examples`
 
-For more information, type: `Get-Help Test-NetworkConnection -Detailed`.
+For more information, type: `Get-Help Test-NetworkConnection -Detailed`
 
-For technical information, type: `Get-Help Test-NetworkConnection -Full`.
+For technical information, type: `Get-Help Test-NetworkConnection -Full`
 
 For online help, type: `Get-Help Test-NetworkConnection -Online`

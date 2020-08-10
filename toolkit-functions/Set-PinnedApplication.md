@@ -26,13 +26,7 @@ Path to the shortcut file to be pinned or unpinned.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -44,10 +38,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Set-PinnedApplication -Examples`.
+To see the examples, type: `Get-Help Set-PinnedApplication -Examples`
 
-For more information, type: `Get-Help Set-PinnedApplication -Detailed`.
+For more information, type: `Get-Help Set-PinnedApplication -Detailed`
 
-For technical information, type: `Get-Help Set-PinnedApplication -Full`.
+For technical information, type: `Get-Help Set-PinnedApplication -Full`
 
 For online help, type: `Get-Help Set-PinnedApplication -Online`

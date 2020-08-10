@@ -26,13 +26,7 @@ e) Pending File Rename Operations (XP, Windows 2003 / 2008)
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -54,10 +48,10 @@ Returns boolean value determining whether or not there is a pending reboot opera
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Get-PendingReboot -Examples`.
+To see the examples, type: `Get-Help Get-PendingReboot -Examples`
 
-For more information, type: `Get-Help Get-PendingReboot -Detailed`.
+For more information, type: `Get-Help Get-PendingReboot -Detailed`
 
-For technical information, type: `Get-Help Get-PendingReboot -Full`.
+For technical information, type: `Get-Help Get-PendingReboot -Full`
 
 For online help, type: `Get-Help Get-PendingReboot -Online`

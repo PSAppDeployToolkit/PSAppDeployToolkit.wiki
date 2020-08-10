@@ -6,7 +6,7 @@ Execute a process with optional arguments, working directory, window style.
 
 ## SYNTAX
 
- `Execute-Process [-Path] <String> [[-Parameters] <String[]>] [-SecureParameters] [[-WindowStyle] {Normal | Hidden | Minimized | Maximized}] [-CreateNoWindow] [[-WorkingDirectory] <String>]`
+ `Execute-Process [-Path] <String> [[-Parameters] <String>] [-SecureParameters] [[-WindowStyle] {Normal | Hidden | Minimized | Maximized}] [-CreateNoWindow] [[-WorkingDirectory] <String>]`
 
 [-NoWait] [-PassThru] [-WaitForMsiExec] [[-MsiExecWaitTime] <TimeSpan>] [[-IgnoreExitCodes] <String>] [[-ContinueOnError] <Boolean>] [<CommonParameters>]
 
@@ -24,7 +24,7 @@ Path to the file to be executed. If the file is located directly in the "Files" 
 
 Otherwise, the full path of the file must be specified. If the files is in a subdirectory of "Files", use the "$dirFiles" variable as shown in the example.
 
-\-Parameters <String[]>
+\-Parameters <String>
 
 Arguments to be passed to the executable
 
@@ -70,17 +70,11 @@ List the exit codes to ignore.
 
 `-ContinueOnError <Boolean>`
 
-Continue if an exit code is returned by the process that is not recognized by the App Deploy Toolkit. Default: $false.
+Continue if an exit code is returned by the process that is not recognized by the App Deploy Toolkit. Default: `$false`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -110,10 +104,10 @@ Launch InstallShield "setup.exe" with embedded MSI and force log files to the lo
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Execute-Process -Examples`.
+To see the examples, type: `Get-Help Execute-Process -Examples`
 
-For more information, type: `Get-Help Execute-Process -Detailed`.
+For more information, type: `Get-Help Execute-Process -Detailed`
 
-For technical information, type: `Get-Help Execute-Process -Full`.
+For technical information, type: `Get-Help Execute-Process -Full`
 
 For online help, type: `Get-Help Execute-Process -Online`

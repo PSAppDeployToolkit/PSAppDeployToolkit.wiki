@@ -16,17 +16,11 @@ Retrieves information about the hardware platform (physical or virtual)
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default is: $true.
+Continue if an error is encountered. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -34,10 +28,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Get-HardwarePlatform -Examples`.
+To see the examples, type: `Get-Help Get-HardwarePlatform -Examples`
 
-For more information, type: `Get-Help Get-HardwarePlatform -Detailed`.
+For more information, type: `Get-Help Get-HardwarePlatform -Detailed`
 
-For technical information, type: `Get-Help Get-HardwarePlatform -Full`.
+For technical information, type: `Get-Help Get-HardwarePlatform -Full`
 
 For online help, type: `Get-Help Get-HardwarePlatform -Online`

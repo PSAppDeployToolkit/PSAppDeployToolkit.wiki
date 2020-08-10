@@ -30,7 +30,7 @@ Choose to skip the test to check whether or not the service exists if it was alr
 
 \-SkipDependentServices [<SwitchParameter>]
 
-Choose to skip checking for and starting dependent services. Default is: $false.
+Choose to skip checking for and starting dependent services. Default is: `$false`.
 
 \-PendingStatusWait <TimeSpan>
 
@@ -42,17 +42,11 @@ Return the System.ServiceProcess.ServiceController service object.
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default is: $true.
+Continue if an error is encountered. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -60,10 +54,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Start-ServiceAndDependencies -Examples`.
+To see the examples, type: `Get-Help Start-ServiceAndDependencies -Examples`
 
-For more information, type: `Get-Help Start-ServiceAndDependencies -Detailed`.
+For more information, type: `Get-Help Start-ServiceAndDependencies -Detailed`
 
-For technical information, type: `Get-Help Start-ServiceAndDependencies -Full`.
+For technical information, type: `Get-Help Start-ServiceAndDependencies -Full`
 
 For online help, type: `Get-Help Start-ServiceAndDependencies -Online`

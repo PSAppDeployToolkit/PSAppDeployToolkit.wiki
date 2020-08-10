@@ -18,13 +18,7 @@ If a valid installed product is found, triggers the Execute-MSI function to patc
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -32,10 +26,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Execute-MSP -Examples`.
+To see the examples, type: `Get-Help Execute-MSP -Examples`
 
-For more information, type: `Get-Help Execute-MSP -Detailed`.
+For more information, type: `Get-Help Execute-MSP -Detailed`
 
-For technical information, type: `Get-Help Execute-MSP -Full`.
+For technical information, type: `Get-Help Execute-MSP -Full`
 
 For online help, type: `Get-Help Execute-MSP -Online`

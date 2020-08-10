@@ -44,7 +44,7 @@ Specifies the level of user rights that Task Scheduler uses to run the task. The
 
 \-Wait [<SwitchParameter>]
 
-Wait for the process, launched by the scheduled task, to complete execution before accepting more input. Default is $false.
+Wait for the process, launched by the scheduled task, to complete execution before accepting more input. Default is `$false`.
 
 \-PassThru [<SwitchParameter>]
 
@@ -52,17 +52,11 @@ Returns the exit code from this function or the process launched by the schedule
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default is $true.
+Continue if an error is encountered. Default is `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -78,10 +72,10 @@ Execute process under a user account by using the default active logged in user 
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Execute-ProcessAsUser -Examples`.
+To see the examples, type: `Get-Help Execute-ProcessAsUser -Examples`
 
-For more information, type: `Get-Help Execute-ProcessAsUser -Detailed`.
+For more information, type: `Get-Help Execute-ProcessAsUser -Detailed`
 
-For technical information, type: `Get-Help Execute-ProcessAsUser -Full`.
+For technical information, type: `Get-Help Execute-ProcessAsUser -Full`
 
 For online help, type: `Get-Help Execute-ProcessAsUser -Online`

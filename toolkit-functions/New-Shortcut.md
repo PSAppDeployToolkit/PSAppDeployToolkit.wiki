@@ -58,17 +58,11 @@ Create a Hotkey to launch the shortcut, e.g. "CTRL+SHIFT+F"
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default is: $true.
+Continue if an error is encountered. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -78,10 +72,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help New-Shortcut -Examples`.
+To see the examples, type: `Get-Help New-Shortcut -Examples`
 
-For more information, type: `Get-Help New-Shortcut -Detailed`.
+For more information, type: `Get-Help New-Shortcut -Detailed`
 
-For technical information, type: `Get-Help New-Shortcut -Full`.
+For technical information, type: `Get-Help New-Shortcut -Full`
 
 For online help, type: `Get-Help New-Shortcut -Online`

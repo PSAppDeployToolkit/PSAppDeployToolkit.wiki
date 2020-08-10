@@ -6,7 +6,7 @@ Retrieves information about installed applications.
 
 ## SYNTAX
 
- `Get-InstalledApplication [[-Name] <String[]>] [-Exact] [-WildCard] [-RegEx] [[-ProductCode] <String>] [-IncludeUpdatesAndHotfixes] [<CommonParameters>]`
+ `Get-InstalledApplication [[-Name] <String>] [-Exact] [-WildCard] [-RegEx] [[-ProductCode] <String>] [-IncludeUpdatesAndHotfixes] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -16,7 +16,7 @@ Returns information about application publisher, name & version, product code, u
 
 ## PARAMETERS
 
-\-Name <String[]>
+\-Name <String>
 
 The name of the application to retrieve information for. Performs a contains match on the application display name by default.
 
@@ -42,13 +42,7 @@ Include matches against updates and hotfixes in results.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -60,10 +54,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Get-InstalledApplication -Examples`.
+To see the examples, type: `Get-Help Get-InstalledApplication -Examples`
 
-For more information, type: `Get-Help Get-InstalledApplication -Detailed`.
+For more information, type: `Get-Help Get-InstalledApplication -Detailed`
 
-For technical information, type: `Get-Help Get-InstalledApplication -Full`.
+For technical information, type: `Get-Help Get-InstalledApplication -Full`
 
 For online help, type: `Get-Help Get-InstalledApplication -Online`

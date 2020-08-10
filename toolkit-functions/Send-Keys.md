@@ -38,13 +38,7 @@ An optional number of seconds to wait after the sending of the keys.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -66,10 +60,10 @@ Send the sequence of keys "Hello world" to the application with a Window Handle 
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Send-Keys -Examples`.
+To see the examples, type: `Get-Help Send-Keys -Examples`
 
-For more information, type: `Get-Help Send-Keys -Detailed`.
+For more information, type: `Get-Help Send-Keys -Detailed`
 
-For technical information, type: `Get-Help Send-Keys -Full`.
+For technical information, type: `Get-Help Send-Keys -Full`
 
 For online help, type: `Get-Help Send-Keys -Online`

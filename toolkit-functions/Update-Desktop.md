@@ -16,17 +16,11 @@ Refresh the Windows Explorer Shell, which causes the desktop icons and the envir
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default is: $true.
+Continue if an error is encountered. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -34,10 +28,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Update-Desktop -Examples`.
+To see the examples, type: `Get-Help Update-Desktop -Examples`
 
-For more information, type: `Get-Help Update-Desktop -Detailed`.
+For more information, type: `Get-Help Update-Desktop -Detailed`
 
-For technical information, type: `Get-Help Update-Desktop -Full`.
+For technical information, type: `Get-Help Update-Desktop -Full`
 
 For online help, type: `Get-Help Update-Desktop -Online`

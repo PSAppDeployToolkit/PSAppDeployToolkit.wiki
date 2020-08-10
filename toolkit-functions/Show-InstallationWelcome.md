@@ -116,11 +116,11 @@ Specify required disk space in MB, used in combination with CheckDiskSpace.
 
 `-MinimizeWindows <Boolean>`
 
-Specifies whether to minimize other windows when displaying prompt. Default: $true.
+Specifies whether to minimize other windows when displaying prompt. Default: `$true`.
 
 `-TopMost <Boolean>`
 
-Specifies whether the windows is the topmost window. Default: $true.
+Specifies whether the windows is the topmost window. Default: `$true`.
 
 \-ForceCountdown <Int32>
 
@@ -132,13 +132,7 @@ Specify whether to display a custom message specified in the XML file. Custom me
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -190,10 +184,10 @@ When deferral expires, prompt the user to close the applications and automatical
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Show-InstallationWelcome -Examples`.
+To see the examples, type: `Get-Help Show-InstallationWelcome -Examples`
 
-For more information, type: `Get-Help Show-InstallationWelcome -Detailed`.
+For more information, type: `Get-Help Show-InstallationWelcome -Detailed`
 
-For technical information, type: `Get-Help Show-InstallationWelcome -Full`.
+For technical information, type: `Get-Help Show-InstallationWelcome -Full`
 
 For online help, type: `Get-Help Show-InstallationWelcome -Online`

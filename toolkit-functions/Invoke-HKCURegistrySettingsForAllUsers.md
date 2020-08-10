@@ -6,7 +6,7 @@ Set current user registry settings for all current users and any new users in th
 
 ## SYNTAX
 
- `Invoke-HKCURegistrySettingsForAllUsers [-RegistrySettings] <ScriptBlock> [[-UserProfiles] <PSObject[]>] [<CommonParameters>]`
+ `Invoke-HKCURegistrySettingsForAllUsers [-RegistrySettings] <ScriptBlock> [[-UserProfiles] <PSObject>] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -26,19 +26,13 @@ The advantage of using this function over ActiveSetup is that a user does not ha
 
 Script block which contains HKCU registry settings which should be modified for all users on the system. Must specify the -SID parameter for all HKCU settings.
 
-\-UserProfiles <PSObject[]>
+\-UserProfiles <PSObject>
 
 Specify the user profiles to modify HKCU registry settings for. Default is all user profiles except for system profiles.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -54,10 +48,10 @@ Invoke-HKCURegistrySettingsForAllUsers -RegistrySettings $HKCURegistrySettings
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Invoke-HKCURegistrySettingsForAllUsers -Examples`.
+To see the examples, type: `Get-Help Invoke-HKCURegistrySettingsForAllUsers -Examples`
 
-For more information, type: `Get-Help Invoke-HKCURegistrySettingsForAllUsers -Detailed`.
+For more information, type: `Get-Help Invoke-HKCURegistrySettingsForAllUsers -Detailed`
 
-For technical information, type: `Get-Help Invoke-HKCURegistrySettingsForAllUsers -Full`.
+For technical information, type: `Get-Help Invoke-HKCURegistrySettingsForAllUsers -Full`
 
 For online help, type: `Get-Help Invoke-HKCURegistrySettingsForAllUsers -Online`

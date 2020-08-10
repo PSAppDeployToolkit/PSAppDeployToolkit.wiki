@@ -24,17 +24,11 @@ Specify whether to register or unregister the DLL. Optional if function is invok
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default is: $true.
+Continue if an error is encountered. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -56,10 +50,10 @@ Register DLL file using the actual name of this function
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Invoke-RegisterOrUnregisterDLL -Examples`.
+To see the examples, type: `Get-Help Invoke-RegisterOrUnregisterDLL -Examples`
 
-For more information, type: `Get-Help Invoke-RegisterOrUnregisterDLL -Detailed`.
+For more information, type: `Get-Help Invoke-RegisterOrUnregisterDLL -Detailed`
 
-For technical information, type: `Get-Help Invoke-RegisterOrUnregisterDLL -Full`.
+For technical information, type: `Get-Help Invoke-RegisterOrUnregisterDLL -Full`
 
 For online help, type: `Get-Help Invoke-RegisterOrUnregisterDLL -Online`

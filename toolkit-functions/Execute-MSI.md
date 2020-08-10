@@ -66,7 +66,7 @@ Overrides the working directory. The working directory is set to the location of
 
 \-SkipMSIAlreadyInstalledCheck [<SwitchParameter>]
 
-Skips the check to determine if the MSI is already installed on the system. Default is: $false.
+Skips the check to determine if the MSI is already installed on the system. Default is: `$false`.
 
 \-IncludeUpdatesAndHotfixes [<SwitchParameter>]
 
@@ -78,17 +78,11 @@ Returns ExitCode, STDOut, and STDErr output from the process.
 
 `-ContinueOnError <Boolean>`
 
-Continue if an exit code is returned by msiexec that is not recognized by the App Deploy Toolkit. Default is: $false.
+Continue if an exit code is returned by msiexec that is not recognized by the App Deploy Toolkit. Default is: `$false`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -122,10 +116,10 @@ Installs an MSP
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Execute-MSI -Examples`.
+To see the examples, type: `Get-Help Execute-MSI -Examples`
 
-For more information, type: `Get-Help Execute-MSI -Detailed`.
+For more information, type: `Get-Help Execute-MSI -Detailed`
 
-For technical information, type: `Get-Help Execute-MSI -Full`.
+For technical information, type: `Get-Help Execute-MSI -Full`
 
 For online help, type: `Get-Help Execute-MSI -Online`

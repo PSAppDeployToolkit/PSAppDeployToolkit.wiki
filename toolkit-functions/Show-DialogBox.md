@@ -42,17 +42,11 @@ Timeout period in seconds before automatically closing the dialog box with the r
 
 `-TopMost <Boolean>`
 
-Specifies whether the message box is a system modal message box and appears in a topmost window. Default: $true.
+Specifies whether the message box is a system modal message box and appears in a topmost window. Default: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -62,14 +56,14 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 `PS C:>Show-DialogBox -Title 'Installation Notice' -Text 'Installation will take approximately 30 minutes. Do you wish to proceed?' -Buttons 'OKCancel' -DefaultButton 'Second' -Icon`
 
-'Exclamation' -Timeout 600 -Topmost $false
+'Exclamation' -Timeout 600 -Topmost `$false`
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Show-DialogBox -Examples`.
+To see the examples, type: `Get-Help Show-DialogBox -Examples`
 
-For more information, type: `Get-Help Show-DialogBox -Detailed`.
+For more information, type: `Get-Help Show-DialogBox -Detailed`
 
-For technical information, type: `Get-Help Show-DialogBox -Full`.
+For technical information, type: `Get-Help Show-DialogBox -Full`
 
 For online help, type: `Get-Help Show-DialogBox -Online`

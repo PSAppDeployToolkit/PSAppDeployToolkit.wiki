@@ -30,17 +30,11 @@ Return the WMI service object.
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default is: $true.
+Continue if an error is encountered. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -54,10 +48,10 @@ Check if a service exists and then delete it by using the -PassThru parameter.
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Test-ServiceExists -Examples`.
+To see the examples, type: `Get-Help Test-ServiceExists -Examples`
 
-For more information, type: `Get-Help Test-ServiceExists -Detailed`.
+For more information, type: `Get-Help Test-ServiceExists -Detailed`
 
-For technical information, type: `Get-Help Test-ServiceExists -Full`.
+For technical information, type: `Get-Help Test-ServiceExists -Full`
 
 For online help, type: `Get-Help Test-ServiceExists -Online`

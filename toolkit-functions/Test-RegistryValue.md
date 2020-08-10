@@ -30,13 +30,7 @@ Specify this parameter from the Invoke-HKCURegistrySettingsForAllUsers function 
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -44,10 +38,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Test-RegistryValue -Examples`.
+To see the examples, type: `Get-Help Test-RegistryValue -Examples`
 
-For more information, type: `Get-Help Test-RegistryValue -Detailed`.
+For more information, type: `Get-Help Test-RegistryValue -Detailed`
 
-For technical information, type: `Get-Help Test-RegistryValue -Full`.
+For technical information, type: `Get-Help Test-RegistryValue -Full`
 
 For online help, type: `Get-Help Test-RegistryValue -Online`

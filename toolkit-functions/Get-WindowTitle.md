@@ -34,13 +34,7 @@ Disables logging messages to the script log file.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -62,10 +56,10 @@ Get details for all windows belonging to Microsoft Word process with name "WINWO
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Get-WindowTitle -Examples`.
+To see the examples, type: `Get-Help Get-WindowTitle -Examples`
 
-For more information, type: `Get-Help Get-WindowTitle -Detailed`.
+For more information, type: `Get-Help Get-WindowTitle -Detailed`
 
-For technical information, type: `Get-Help Get-WindowTitle -Full`.
+For technical information, type: `Get-Help Get-WindowTitle -Full`
 
 For online help, type: `Get-Help Get-WindowTitle -Online`

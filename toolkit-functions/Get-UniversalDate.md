@@ -20,17 +20,11 @@ Specify the DateTime in the current culture.
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default: $false.
+Continue if an error is encountered. Default: `$false`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -46,10 +40,10 @@ Returns the date for the current culture in a universal sortable date time patte
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Get-UniversalDate -Examples`.
+To see the examples, type: `Get-Help Get-UniversalDate -Examples`
 
-For more information, type: `Get-Help Get-UniversalDate -Detailed`.
+For more information, type: `Get-Help Get-UniversalDate -Detailed`
 
-For technical information, type: `Get-Help Get-UniversalDate -Full`.
+For technical information, type: `Get-Help Get-UniversalDate -Full`
 
 For online help, type: `Get-Help Get-UniversalDate -Online`

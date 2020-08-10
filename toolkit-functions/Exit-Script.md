@@ -20,13 +20,7 @@ The exit code to be passed from the script to the parent process, e.g. SCCM
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -38,10 +32,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Exit-Script -Examples`.
+To see the examples, type: `Get-Help Exit-Script -Examples`
 
-For more information, type: `Get-Help Exit-Script -Detailed`.
+For more information, type: `Get-Help Exit-Script -Detailed`
 
-For technical information, type: `Get-Help Exit-Script -Full`.
+For technical information, type: `Get-Help Exit-Script -Full`
 
 For online help, type: `Get-Help Exit-Script -Online`

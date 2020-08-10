@@ -22,7 +22,7 @@ Path of the registry key to delete.
 
 Name of the registry value to delete.
 
-\-Recurse [<SwitchParameter>]
+`-Recurse [<SwitchParameter>]`
 
 Delete registry key recursively.
 
@@ -34,17 +34,11 @@ Specify this parameter from the Invoke-HKCURegistrySettingsForAllUsers function 
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default is: $true.
+Continue if an error is encountered. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -56,10 +50,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Remove-RegistryKey -Examples`.
+To see the examples, type: `Get-Help Remove-RegistryKey -Examples`
 
-For more information, type: `Get-Help Remove-RegistryKey -Detailed`.
+For more information, type: `Get-Help Remove-RegistryKey -Detailed`
 
-For technical information, type: `Get-Help Remove-RegistryKey -Full`.
+For technical information, type: `Get-Help Remove-RegistryKey -Full`
 
 For online help, type: `Get-Help Remove-RegistryKey -Online`

@@ -6,7 +6,7 @@ Get the User Profile Path, User Account Sid, and the User Account Name for all u
 
 ## SYNTAX
 
- `Get-UserProfiles [[-ExcludeNTAccount] <String[]>] [[-ExcludeSystemProfiles] <Boolean>] [-ExcludeDefaultUser] [<CommonParameters>]`
+ `Get-UserProfiles [[-ExcludeNTAccount] <String>] [[-ExcludeSystemProfiles] <Boolean>] [-ExcludeDefaultUser] [<CommonParameters>]`
 
 ## DESCRIPTION
 
@@ -16,27 +16,21 @@ Please note that the NTAccount property may be empty for some user profiles but 
 
 ## PARAMETERS
 
-\-ExcludeNTAccount <String[]>
+\-ExcludeNTAccount <String>
 
 Specify NT account names in Domain\Username format to exclude from the list of user profiles.
 
 `-ExcludeSystemProfiles <Boolean>`
 
-Exclude system profiles: SYSTEM, LOCAL SERVICE, NETWORK SERVICE. Default is: $true.
+Exclude system profiles: SYSTEM, LOCAL SERVICE, NETWORK SERVICE. Default is: `$true`.
 
 \-ExcludeDefaultUser [<SwitchParameter>]
 
-Exclude the Default User. Default is: $false.
+Exclude the Default User. Default is: `$false`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -50,16 +44,16 @@ Returns the following properties for each user profile on the system: NTAccount,
 
 -------------------------- EXAMPLE 3 --------------------------
 
-`PS C:>[string[]]$ProfilePaths = Get-UserProfiles | Select-Object -ExpandProperty 'ProfilePath'`
+`PS C:>[string]$ProfilePaths = Get-UserProfiles | Select-Object -ExpandProperty 'ProfilePath'`
 
 Returns the user profile path for each user on the system. This information can then be used to make modifications under the user profile on the filesystem.
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Get-UserProfiles -Examples`.
+To see the examples, type: `Get-Help Get-UserProfiles -Examples`
 
-For more information, type: `Get-Help Get-UserProfiles -Detailed`.
+For more information, type: `Get-Help Get-UserProfiles -Detailed`
 
-For technical information, type: `Get-Help Get-UserProfiles -Full`.
+For technical information, type: `Get-Help Get-UserProfiles -Full`
 
 For online help, type: `Get-Help Get-UserProfiles -Online`

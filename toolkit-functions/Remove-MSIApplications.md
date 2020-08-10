@@ -70,17 +70,11 @@ Returns ExitCode, STDOut, and STDErr output from the process.
 
 `-ContinueOnError <Boolean>`
 
-Continue if an exit code is returned by msiexec that is not recognized by the App Deploy Toolkit. Default is: $true.
+Continue if an exit code is returned by msiexec that is not recognized by the App Deploy Toolkit. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -96,7 +90,7 @@ Removes all versions of software that match the name "Adobe"
 
 -------------------------- EXAMPLE 3 --------------------------
 
-`PS C:>Remove-MSIApplications -Name 'Java 8 Update' -FilterApplication ('Is64BitApplication', $false, 'Exact'),('Publisher', 'Oracle Corporation', 'Exact')`
+`PS C:>Remove-MSIApplications -Name 'Java 8 Update' -FilterApplication ('Is64BitApplication', `$false`, 'Exact'),('Publisher', 'Oracle Corporation', 'Exact')`
 
 Removes all versions of software that match the name "Java 8 Update" where the software is 32-bits and the publisher is "Oracle Corporation".
 
@@ -120,7 +114,7 @@ NOTE: if only specifying a single row in the two-dimensional array, the array mu
 
 `PS C:>Remove-MSIApplications -Name 'Java 8 Update' -ExcludeFromUninstall`
 
-('Is64BitApplication', $true, 'Exact'),
+('Is64BitApplication', `$true`, 'Exact'),
 
 ('DisplayName', 'Java 8 Update 45', 'Exact'),
 
@@ -136,10 +130,10 @@ Removes all versions of software that match the name "Java 8 Update"; however, i
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Remove-MSIApplications -Examples`.
+To see the examples, type: `Get-Help Remove-MSIApplications -Examples`
 
-For more information, type: `Get-Help Remove-MSIApplications -Detailed`.
+For more information, type: `Get-Help Remove-MSIApplications -Detailed`
 
-For technical information, type: `Get-Help Remove-MSIApplications -Full`.
+For technical information, type: `Get-Help Remove-MSIApplications -Full`
 
 For online help, type: `Get-Help Remove-MSIApplications -Online`

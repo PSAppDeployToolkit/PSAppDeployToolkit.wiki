@@ -46,7 +46,7 @@ Show a system icon in the prompt. Options: Application, Asterisk, Error, Exclama
 
 \-NoWait [<SwitchParameter>]
 
-Specifies whether to show the prompt asynchronously (i.e. allow the script to continue without waiting for a response). Default: $false.
+Specifies whether to show the prompt asynchronously (i.e. allow the script to continue without waiting for a response). Default: `$false`.
 
 \-PersistPrompt [<SwitchParameter>]
 
@@ -54,7 +54,7 @@ Specify whether to make the prompt persist in the center of the screen every 10 
 
 `-MinimizeWindows <Boolean>`
 
-Specifies whether to minimize other windows when displaying prompt. Default: $false.
+Specifies whether to minimize other windows when displaying prompt. Default: `$false`.
 
 \-Timeout <Int32>
 
@@ -62,17 +62,11 @@ Specifies the time period in seconds after which the prompt should timeout. Defa
 
 `-ExitOnTimeout <Boolean>`
 
-Specifies whether to exit the script if the UI times out. Default: $true.
+Specifies whether to exit the script if the UI times out. Default: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -88,10 +82,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Show-InstallationPrompt -Examples`.
+To see the examples, type: `Get-Help Show-InstallationPrompt -Examples`
 
-For more information, type: `Get-Help Show-InstallationPrompt -Detailed`.
+For more information, type: `Get-Help Show-InstallationPrompt -Detailed`
 
-For technical information, type: `Get-Help Show-InstallationPrompt -Full`.
+For technical information, type: `Get-Help Show-InstallationPrompt -Full`
 
 For online help, type: `Get-Help Show-InstallationPrompt -Online`

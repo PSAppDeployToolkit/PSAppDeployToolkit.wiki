@@ -30,13 +30,7 @@ The UI will restore/reposition itself persistently based on the interval value s
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -48,10 +42,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Show-InstallationRestartPrompt -Examples`.
+To see the examples, type: `Get-Help Show-InstallationRestartPrompt -Examples`
 
-For more information, type: `Get-Help Show-InstallationRestartPrompt -Detailed`.
+For more information, type: `Get-Help Show-InstallationRestartPrompt -Detailed`
 
-For technical information, type: `Get-Help Show-InstallationRestartPrompt -Full`.
+For technical information, type: `Get-Help Show-InstallationRestartPrompt -Full`
 
 For online help, type: `Get-Help Show-InstallationRestartPrompt -Online`

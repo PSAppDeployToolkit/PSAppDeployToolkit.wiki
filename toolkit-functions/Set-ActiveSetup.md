@@ -70,17 +70,11 @@ Remove Active Setup entry from HKLM registry hive. Will also load each logon use
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default is: $true.
+Continue if an error is encountered. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -90,7 +84,7 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 `PS C:>Set-ActiveSetup -StubExePath "$envWinDir\regedit.exe" -Arguments "/S \`"%SystemDrive%\Program Files (x86)\PS App Deploy\PSAppDeployHKCUSettings.reg\`"" -Description 'PS App Deploy Config'`
 
-\-Key 'PS_App_Deploy_Config' -ContinueOnError $true
+\-Key 'PS_App_Deploy_Config' -ContinueOnError `$true`
 
 -------------------------- EXAMPLE 3 --------------------------
 
@@ -100,10 +94,10 @@ Deletes "ProgramUserConfig" active setup entry from all registry hives.
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Set-ActiveSetup -Examples`.
+To see the examples, type: `Get-Help Set-ActiveSetup -Examples`
 
-For more information, type: `Get-Help Set-ActiveSetup -Detailed`.
+For more information, type: `Get-Help Set-ActiveSetup -Detailed`
 
-For technical information, type: `Get-Help Set-ActiveSetup -Full`.
+For technical information, type: `Get-Help Set-ActiveSetup -Full`
 
 For online help, type: `Get-Help Set-ActiveSetup -Online`

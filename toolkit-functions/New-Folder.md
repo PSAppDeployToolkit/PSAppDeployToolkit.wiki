@@ -20,17 +20,11 @@ Path to the new folder to create.
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default is: $true.
+Continue if an error is encountered. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -38,10 +32,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help New-Folder -Examples`.
+To see the examples, type: `Get-Help New-Folder -Examples`
 
-For more information, type: `Get-Help New-Folder -Detailed`.
+For more information, type: `Get-Help New-Folder -Detailed`
 
-For technical information, type: `Get-Help New-Folder -Full`.
+For technical information, type: `Get-Help New-Folder -Full`
 
 For online help, type: `Get-Help New-Folder -Online`

@@ -20,17 +20,11 @@ KBNumber of the update.
 
 `-ContinueOnError <Boolean>`
 
-Suppress writing log message to console on failure to write message to log file. Default is: $true.
+Suppress writing log message to console on failure to write message to log file. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -38,10 +32,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Test-MSUpdates -Examples`.
+To see the examples, type: `Get-Help Test-MSUpdates -Examples`
 
-For more information, type: `Get-Help Test-MSUpdates -Detailed`.
+For more information, type: `Get-Help Test-MSUpdates -Detailed`
 
-For technical information, type: `Get-Help Test-MSUpdates -Full`.
+For technical information, type: `Get-Help Test-MSUpdates -Full`
 
 For online help, type: `Get-Help Test-MSUpdates -Online`

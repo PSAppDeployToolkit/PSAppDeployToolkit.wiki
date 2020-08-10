@@ -16,13 +16,7 @@ Tests whether someone is presenting using PowerPoint in either fullscreen slides
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -30,10 +24,10 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Test-PowerPoint -Examples`.
+To see the examples, type: `Get-Help Test-PowerPoint -Examples`
 
-For more information, type: `Get-Help Test-PowerPoint -Detailed`.
+For more information, type: `Get-Help Test-PowerPoint -Detailed`
 
-For technical information, type: `Get-Help Test-PowerPoint -Full`.
+For technical information, type: `Get-Help Test-PowerPoint -Full`
 
 For online help, type: `Get-Help Test-PowerPoint -Online`

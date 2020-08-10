@@ -32,25 +32,19 @@ Specify this parameter from the Invoke-HKCURegistrySettingsForAllUsers function 
 
 \-ReturnEmptyKeyIfExists [<SwitchParameter>]
 
-Return the registry key if it exists but it has no property/value pairs underneath it. Default is: $false.
+Return the registry key if it exists but it has no property/value pairs underneath it. Default is: `$false`.
 
 \-DoNotExpandEnvironmentNames [<SwitchParameter>]
 
-Return unexpanded REG_EXPAND_SZ values. Default is: $false.
+Return unexpanded REG_EXPAND_SZ values. Default is: `$false`.
 
 `-ContinueOnError <Boolean>`
 
-Continue if an error is encountered. Default is: $true.
+Continue if an error is encountered. Default is: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -76,10 +70,10 @@ Returns %ProgramFiles%\Java instead of C:\Program Files\Java
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Get-RegistryKey -Examples`.
+To see the examples, type: `Get-Help Get-RegistryKey -Examples`
 
-For more information, type: `Get-Help Get-RegistryKey -Detailed`.
+For more information, type: `Get-Help Get-RegistryKey -Detailed`
 
-For technical information, type: `Get-Help Get-RegistryKey -Full`.
+For technical information, type: `Get-Help Get-RegistryKey -Full`
 
 For online help, type: `Get-Help Get-RegistryKey -Online`

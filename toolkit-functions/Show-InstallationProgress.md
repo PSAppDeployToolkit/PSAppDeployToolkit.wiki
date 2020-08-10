@@ -30,17 +30,11 @@ The location of the progress window. Default: just below top, centered.
 
 `-TopMost <Boolean>`
 
-Specifies whether the progress window should be topmost. Default: $true.
+Specifies whether the progress window should be topmost. Default: `$true`.
 
 <CommonParameters>
 
-This cmdlet supports the common parameters: Verbose, Debug,
-
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-
-[about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see [about_CommonParameters](https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 -------------------------- EXAMPLE 1 --------------------------
 
@@ -58,14 +52,14 @@ Uses the default status message from the XML configuration file.
 
 -------------------------- EXAMPLE 4 --------------------------
 
-`PS C:>Show-InstallationProgress -StatusMessage 'Installation in Progress...' -WindowLocation 'BottomRight' -TopMost $false`
+`PS C:>Show-InstallationProgress -StatusMessage 'Installation in Progress...' -WindowLocation 'BottomRight' -TopMost `$false``
 
 ## REMARKS
 
-To see the examples, type: `Get-Help Show-InstallationProgress -Examples`.
+To see the examples, type: `Get-Help Show-InstallationProgress -Examples`
 
-For more information, type: `Get-Help Show-InstallationProgress -Detailed`.
+For more information, type: `Get-Help Show-InstallationProgress -Detailed`
 
-For technical information, type: `Get-Help Show-InstallationProgress -Full`.
+For technical information, type: `Get-Help Show-InstallationProgress -Full`
 
 For online help, type: `Get-Help Show-InstallationProgress -Online`
