@@ -36,7 +36,7 @@ The toolkit has a number of internal variables which can be used in your script.
 | $envCommonDocuments                      | e.g. C:\Users\Public\Documents                                                                |
 | $envCommonStartMenuPrograms              | e.g. C:\ProgramData\Microsoft\Windows\Start Menu\Programs                                     |
 | $envCommonStartMenu                      | e.g. C:\ProgramData\Microsoft\Windows\Start Menu                                              |
-| $envCommonStartUp                        | e.g. C:\ProgramData\Microsoft\Windows\Start Menu                                              |
+| $envCommonStartUp                        | e.g. C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup                             |
 | $envCommonTemplates                      | e.g. C:\ProgramData\Microsoft\Windows\Templates                                               |
 | $envComputerName                         | $COMPUTERNAME% (e.g. computer1)                                                               |
 | $envComputerNameFQDN                     | Fully qualified computer name (e.g. computer1.conto.contoso.com)                              |
