@@ -38,14 +38,8 @@ While we have attempted to maintain this backwards compatibility through the lif
 
 PowerShell App Deployment Toolkit - Provides a set of functions to perform common application deployment tasks on Windows.
 
-Copyright (C) 2017 - Sean Lillis, Dan Cunningham, Muhammad Mashwani, Aman Motazedian.
+Copyright (C) 2022 - Sean Lillis, Dan Cunningham, Muhammad Mashwani.
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version. This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
 You should have received a copy of the GNU Lesser General Public License along with this program. If not, see <http://www.gnu.org/licenses/>.
-
-## Donations
-
-We have invested our spare time in the creation and ongoing development, maintenance and support of this community tool on a voluntary basis – it is not part of our day jobs\! Donations to the project are welcome, please visit the following page for details on making a contribution:
-
-<http://psappdeploytoolkit.com/about-us/donate>
