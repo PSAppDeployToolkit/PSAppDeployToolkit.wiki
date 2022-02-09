@@ -32,7 +32,7 @@ Arguments to be passed to the executable
 
 Hides all parameters passed to the executable from the Toolkit log file
 
-`-WindowStyle
+`-WindowStyle`
 
 Style of the window of the process executed. Options: Normal, Hidden, Maximized, Minimized. Default: Normal.
 
