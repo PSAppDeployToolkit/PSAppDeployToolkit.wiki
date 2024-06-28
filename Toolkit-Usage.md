@@ -86,6 +86,8 @@ Aside from customizing the “Deploy-Application.ps1” script to deploy your ap
 
 **AppDeployToolkitLogo.ico** - To brand the balloon notifications and UI window title bars with your own custom/corporate logo, replace the AppDeployToolkitLogo.ico file with your own .ico file (retaining the file name)
 
+**AppDeployToolkitLogo.png** - To brand the toolkit UI prompts with your own custom/corporate logo, replace the AppDeployToolkitLogo.png file with your own .png file (retaining the file name). The file must be in PNG format and must be 1024 x 1024 in size.
+
 **AppDeployToolkitBanner.png** - To brand the toolkit UI prompts with your own custom/corporate banner, replace the AppDeployToolkitBanner.png file with your own .png file (retaining the file name). The file must be in PNG format and must be 450 x 50 in size.
 
 **CompressLogs (option in AppDeployToolkitConfig.xml)** - One of the Toolkit Options in the AppDeployToolkitConfig.xml file is CompressLogs. Enabling this option will create a temporary logging folder where you can save all of the log files you want to include in the single ZIP file that will be created from this folder.
